@@ -1,0 +1,65 @@
+{
+  "n": 10,
+  "pages_csv": "/home/jovyan/work/production-ai-agents-for-media-generation/01-consistent-media-generation-on-serverless-gpus/assets/pages.csv",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "region": null,
+  "platform": null,
+  "preset": null,
+  "billing": null,
+  "started_at": "2026-12-07T23:30:52.651460+00:00",
+  "finished_at": "2026-12-07T23:31:06.425280+00:00",
+  "runtime_s": 13.774,
+  "steps": {
+    "text": {
+      "load_s": null,
+      "latency_s": {
+        "1": 0.001,
+        "2": 0.001,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0
+      },
+      "median_s": 0.0,
+      "total_s": 0.002
+    },
+    "illustration": {
+      "load_s": 3.502,
+      "latency_s": {
+        "1": 0.734,
+        "2": 0.758,
+        "3": 0.725,
+        "4": 0.771,
+        "5": 0.735,
+        "6": 0.752,
+        "7": 0.716,
+        "8": 0.712,
+        "9": 0.739,
+        "10": 0.711
+      },
+      "median_s": 0.734,
+      "total_s": 10.855
+    },
+    "card": {
+      "load_s": null,
+      "latency_s": {
+        "1": 0.287,
+        "2": 0.238,
+        "3": 0.259,
+        "4": 0.271,
+        "5": 0.281,
+        "6": 0.299,
+        "7": 0.235,
+        "8": 0.247,
+        "9": 0.293,
+        "10": 0.221
+      },
+      "median_s": 0.265,
+      "total_s": 2.631
+    }
+  }
+}
