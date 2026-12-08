@@ -17,4 +17,6 @@ Due to time constraint and cost, I didn't experiment with the prompts/code furth
 
 5) The plush toy generated in page 8 looks a bit ... not like a plush toy. See `punch-kun-dev-batch/cards/8/illustration(8)`
 
+6) The generated page 3 makes it look like Punch-kun's tail was not attached to his body. I'm also not convinced that Japanese macaques have such a long tail. The zookeeper's hands seem to be missing.
 
+7) Punch-kun was supposed to be introduced to a new plush toy but page 5 illustrates a monkey befriending a child human which is not what the text is narrating.
