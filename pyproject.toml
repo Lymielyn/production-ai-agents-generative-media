@@ -1,0 +1,22 @@
+[project]
+name = "production-ai-agents-generative-media"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ly N", email = "" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "diffusers>=0.43.0",
+    "pydantic>=2.14.4",
+    "rich>=15.0.0",
+    "torch>=2.15.0",
+]
+
+[project.scripts]
+production-ai-agents-generative-media = "production_ai_agents_generative_media:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
