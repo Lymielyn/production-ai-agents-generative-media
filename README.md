@@ -2,9 +2,9 @@
 
 Learning to Generate Media with Nebius
 
-Homework 1 -Submitted 7th December 2026
+## Homework 1 - Submitted 7th December 2026
 
-## Issues spotted:
+### Issues spotted while working on Homework 1:
 1) Page 2, 3 and 7 have a different art style than the other pages in the storybook. 
 
 Due to time constraint and cost, I didn't experiment with the prompts/code further but will need to revisit and understand why it happened.
@@ -20,3 +20,5 @@ Due to time constraint and cost, I didn't experiment with the prompts/code furth
 6) The generated page 3 makes it look like Punch-kun's tail was not attached to his body. I'm also not convinced that Japanese macaques have such a long tail. The zookeeper's hands seem to be missing.
 
 7) Punch-kun was supposed to be introduced to a new plush toy but page 5 illustrates a monkey befriending a child human which is not what the text is narrating.
+
+## Homework 2 - Due 14th December 2026

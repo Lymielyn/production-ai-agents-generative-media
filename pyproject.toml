@@ -9,7 +9,14 @@ authors = [
 requires-python = ">=3.13"
 dependencies = [
     "diffusers>=0.43.0",
+    "jupyter>=1.1.1",
+    "nebius-serverless>=0.2.1,<0.3",
+    "pillow>=13.0.0",
     "pydantic>=2.14.4",
+    "pydantic-ai>=2.81.0",
+    "python-certifi-win32>=1.6.1",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
     "rich>=15.0.0",
     "torch>=2.15.0",
 ]
@@ -20,3 +27,8 @@ production-ai-agents-generative-media = "production_ai_agents_generative_media:m
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]

@@ -1,2 +1,5 @@
 .venv
 .mypy_cache
+.env
+awscliv2.zip
+aws
