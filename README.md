@@ -21,4 +21,12 @@ Due to time constraint and cost, I didn't experiment with the prompts/code furth
 
 7) Punch-kun was supposed to be introduced to a new plush toy but page 5 illustrates a monkey befriending a child human which is not what the text is narrating.
 
-## Homework 2 - Due 14th December 2026
+## Homework 2 - Submitted 14th December 2026
+
+Used the judge on page 9 of the storybook, previously generated in Module 1 Homework. It correctly identify the second point:
+
+2) Page 9 - somehow the model combined the adult monkey and the zookeeper. So it ended up generating an adult monkey wearing the zookeeper's clothes.
+
+The agent evaluated the image, tried to regenerate with different prompts but all 4 batches could not generate the correct image so no video was produced. See `punch_kun_media_generation.ipynb`
+
+Might be worth trying differenr models or polish the prompts even more.
