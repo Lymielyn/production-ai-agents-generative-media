@@ -1,0 +1,15 @@
+{
+  "id": "z186",
+  "name": "Toby",
+  "job_id": "aijob-e00n0y8fxr8b43df7f",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-176-200/cards/z186/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 108,
+  "image_sha256": "d425ac6deea1956b1506546616b0b3e1d285f851e845ef1c975da96305e15851",
+  "reasons": [
+    "The frog is not clearly 'enjoying discovering' the flowers. It is simply near them. The scene lacks a sense of interaction or delight.",
+    "There is a logo/signature in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to emphasize the frog's interaction with the flowers. For example, 'Toby, a tomato frog, happily discovering and smelling hidden flowers.' Also, explicitly state 'no signatures or logos' in the negative prompt."
+}

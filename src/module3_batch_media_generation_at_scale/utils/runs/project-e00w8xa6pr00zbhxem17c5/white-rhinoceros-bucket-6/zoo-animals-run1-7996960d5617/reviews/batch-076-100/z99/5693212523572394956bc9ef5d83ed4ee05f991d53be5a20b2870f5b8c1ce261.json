@@ -1,0 +1,15 @@
+{
+  "id": "z99",
+  "name": "Zinnia",
+  "job_id": "aijob-e00m6qnpep7wewydc6",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-076-100/cards/z99/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 478,
+  "tokens_out": 115,
+  "image_sha256": "4590533e9b7748b009007713901d16d41210658c9bb6c582ead1a761cea03ccb",
+  "reasons": [
+    "The puffin is not shown building tiny nests.",
+    "There is lettering/a signature in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to explicitly request the puffin actively building nests, and to reinforce the 'Must not show' requirement for lettering or logos. For example: 'Storybook scene: Zinnia, an Atlantic puffin actively building a tiny nest out of twigs and grass. Must show: the animal enjoying building tiny nests. Must not show: lettering or logos.'"
+}

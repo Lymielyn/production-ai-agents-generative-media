@@ -1,0 +1,15 @@
+{
+  "id": "z156",
+  "name": "Nico",
+  "job_id": "aijob-e00n0vskebd3adnn9w",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-151-175/cards/z156/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 161,
+  "image_sha256": "4f3ebd43ee3ebdc3f41ac745160860dd952fbfdeb80c5be87926e91c41d80d86",
+  "reasons": [
+    "The prompt asks for the animal to be enjoying listening to winter birdsong, but there is no indication of other birds or any action suggesting listening. The image shows a canary and a hummingbird, but doesn't convey the 'listening' aspect.",
+    "The scene doesn't clearly depict a winter setting. While there are bare branches, it doesn't feel distinctly 'winter'."
+  ],
+  "fix": "Revise the prompt to specifically request the canary looking towards or reacting to other birds (representing winter birdsong) in a snowy or cold-looking environment. For example: 'Nico, a canary, perched on a snowy branch, head tilted upwards, listening intently to the winter birdsong. Focus on a cozy winter scene.'"
+}

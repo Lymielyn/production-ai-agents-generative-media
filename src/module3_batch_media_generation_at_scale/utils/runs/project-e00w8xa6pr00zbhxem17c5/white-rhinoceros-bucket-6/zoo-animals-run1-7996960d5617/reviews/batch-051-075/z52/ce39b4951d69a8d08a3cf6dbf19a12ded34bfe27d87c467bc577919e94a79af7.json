@@ -1,0 +1,15 @@
+{
+  "id": "z52",
+  "name": "Poppy",
+  "job_id": "aijob-e00n296dndmpg6beyf",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-051-075/cards/z52/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 85,
+  "image_sha256": "e0c3a8f75f03fe80f893b8033f9a0da6e5cb13faa70c9ffa1109ddfb1d0d65a6",
+  "reasons": [
+    "The chinchilla is not shown making new friends; it is alone in the scene.",
+    "There is a logo/lettering in the bottom right corner of the image."
+  ],
+  "fix": "Revise the prompt to explicitly request the chinchilla interacting with other friendly animals. Also, instruct the model to avoid any lettering or logos in the image."
+}

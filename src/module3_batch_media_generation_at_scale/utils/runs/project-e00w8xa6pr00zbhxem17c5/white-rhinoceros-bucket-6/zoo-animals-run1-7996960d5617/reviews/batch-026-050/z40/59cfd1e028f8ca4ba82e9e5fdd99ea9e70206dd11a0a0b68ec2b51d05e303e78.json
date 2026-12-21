@@ -1,0 +1,15 @@
+{
+  "id": "z40",
+  "name": "Crumble",
+  "job_id": "aijob-e00y0jtw0gn1x39kfr",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-026-050/cards/z40/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 93,
+  "image_sha256": "876b0f4988331e6a9ea268b34b4a78abc0456ad84576a518816b6b27d426e289",
+  "reasons": [
+    "The quokka is not clearly depicted as dancing.",
+    "The scene lacks a sense of dynamic movement associated with dancing."
+  ],
+  "fix": "Revise the prompt to specifically request the quokka in a dancing pose, such as 'Crumble, a quokka, joyfully dancing amongst falling autumn leaves'. Emphasize the action of dancing to ensure it's clearly visible in the illustration."
+}

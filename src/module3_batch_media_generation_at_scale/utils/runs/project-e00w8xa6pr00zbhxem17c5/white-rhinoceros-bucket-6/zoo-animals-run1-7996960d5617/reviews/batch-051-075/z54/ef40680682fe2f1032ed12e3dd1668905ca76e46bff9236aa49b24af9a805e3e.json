@@ -1,0 +1,15 @@
+{
+  "id": "z54",
+  "name": "Sonnet",
+  "job_id": "aijob-e00n296dndmpg6beyf",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-051-075/cards/z54/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 81,
+  "image_sha256": "60f040f4b031f3217283fe54d6b4f6e86ae08611079edc3595d6e7605de6f86f",
+  "reasons": [
+    "The animal is not splashing in puddles.",
+    "There are no puddles in the scene."
+  ],
+  "fix": "Revise the prompt to explicitly request puddles and the agouti actively splashing in them. For example: \"Storybook scene: Sonnet, a agouti, happily splashing in puddles after a rain shower.\""
+}

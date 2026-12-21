@@ -1,0 +1,15 @@
+{
+  "id": "z20",
+  "name": "Tumble",
+  "job_id": "aijob-e00x31n45z7yz12ep7",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/resume/cards/z20/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 480,
+  "tokens_out": 128,
+  "image_sha256": "b8bfa28fbef705b02d910c1823ce938e8ddb60b5b24d769d21732e1d9ab87ad5",
+  "reasons": [
+    "The lemur is not clearly enjoying dancing; it is simply sitting amongst leaves. The leaves are falling, but the lemur isn't interacting with them in a way that suggests dancing.",
+    "The prompt asks for the animal to be 'enjoying dancing in falling leaves', implying movement. The image shows a static pose."
+  ],
+  "fix": "Revise the prompt to specifically request a dynamic pose, such as 'Tumble, a ring-tailed lemur, leaping and twirling joyfully amongst falling autumn leaves'. Emphasize the action of dancing and enjoyment."
+}

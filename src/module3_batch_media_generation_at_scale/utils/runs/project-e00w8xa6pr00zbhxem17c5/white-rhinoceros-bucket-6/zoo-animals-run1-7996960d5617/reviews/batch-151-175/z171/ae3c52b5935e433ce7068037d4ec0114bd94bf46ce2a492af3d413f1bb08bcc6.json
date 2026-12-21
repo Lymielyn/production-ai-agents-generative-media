@@ -1,0 +1,12 @@
+{
+  "id": "z171",
+  "name": "Delphi",
+  "job_id": "aijob-e00n0vskebd3adnn9w",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-151-175/cards/z171/illustration.png",
+  "verdict": "PASS",
+  "tokens_in": 479,
+  "tokens_out": 42,
+  "image_sha256": "7b3de986362fa71b374fa2dcc94efc0f6fd48c90c690193d3307ffff14023007",
+  "reasons": [],
+  "fix": "The illustration meets all requirements. The skink is clearly enjoying sorting colourful buttons, and there are no visible logos or lettering."
+}

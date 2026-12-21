@@ -1,0 +1,16 @@
+{
+  "id": "z149",
+  "name": "Gus",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z149/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 118,
+  "image_sha256": "f6e86ea14cc7592cbf89b70a528c47b50e60ab84a187aaa401f9dcf5ffe62283",
+  "reasons": [
+    "The magpie is not shown enjoying painting.",
+    "The magpie is not shown using berry colours for painting.",
+    "There is a signature/logo in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to explicitly request the magpie actively painting with berries or berry juice, and to ensure no signatures or logos are present. For example: 'Storybook scene: Gus, a magpie painting with bright berry juice on a canvas. The scene should be vibrant and colourful. Must not show lettering or logos.'"
+}

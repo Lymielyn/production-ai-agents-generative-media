@@ -1,0 +1,15 @@
+{
+  "id": "z112",
+  "name": "Scribble",
+  "job_id": "aijob-e00avb7aj7fpvhe9r7",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-101-125/cards/z112/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 98,
+  "image_sha256": "79d531c13eadd0248e3f8109b1448feaa4d145c12f9b412f913ef4b57780ee84",
+  "reasons": [
+    "The illustration shows a single pheasant and does not depict the animal enjoying making new friends.",
+    "The prompt requests a 'storybook scene' which implies a more complex setting or interaction than is present in the image."
+  ],
+  "fix": "Revise the prompt to include other animals interacting positively with the golden pheasant. For example: 'Storybook scene: Scribble, a golden pheasant, happily playing with a group of forest friends.'"
+}

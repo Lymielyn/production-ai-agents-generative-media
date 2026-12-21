@@ -1,0 +1,15 @@
+{
+  "id": "z14",
+  "name": "Nettle",
+  "job_id": "aijob-e00x31n45z7yz12ep7",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/resume/cards/z14/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 92,
+  "image_sha256": "143f936e061f19ea5570b8445acd5e53dcb61d25319c9184c01766ca1ddbe842",
+  "reasons": [
+    "The bear is not splashing in puddles.",
+    "There are no puddles in the scene."
+  ],
+  "fix": "Revise the prompt to explicitly request puddles and the bear interacting with them. For example: \"Storybook scene: Nettle, a brown bear enjoying splashing in puddles. Must show: the animal enjoying splashing in puddles. Must not show: lettering or logos.\" "
+}

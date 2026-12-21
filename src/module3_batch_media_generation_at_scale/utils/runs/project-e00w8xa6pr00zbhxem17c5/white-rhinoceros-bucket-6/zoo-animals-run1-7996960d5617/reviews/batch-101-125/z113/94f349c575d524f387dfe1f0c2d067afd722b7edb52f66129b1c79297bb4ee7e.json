@@ -1,0 +1,15 @@
+{
+  "id": "z113",
+  "name": "Tuppence",
+  "job_id": "aijob-e00avb7aj7fpvhe9r7",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-101-125/cards/z113/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 105,
+  "image_sha256": "52e044ef5d29b95bc9f6587b4ae8dfb008322c09e9fb3d790f2e089b7b6589f6",
+  "reasons": [
+    "The owl is not enjoying or sharing berry snacks. The berries are present, but the owl is not interacting with them.",
+    "The owl is not actively *sharing* the snacks."
+  ],
+  "fix": "Revise the prompt to specifically request the owl actively eating or offering berries to another creature, or holding berries in its talons. For example: 'Storybook scene: Tuppence, a barn owl, happily sharing berry snacks with a field mouse.'"
+}

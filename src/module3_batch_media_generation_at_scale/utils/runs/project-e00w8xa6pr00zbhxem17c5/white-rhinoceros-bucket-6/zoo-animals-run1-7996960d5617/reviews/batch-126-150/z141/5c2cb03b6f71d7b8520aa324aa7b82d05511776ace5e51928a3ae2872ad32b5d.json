@@ -1,0 +1,15 @@
+{
+  "id": "z141",
+  "name": "Yoshi",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z141/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 83,
+  "image_sha256": "91932c59f42102cbd159ca1ffac680b608d667920f440bd86b0936c318679031",
+  "reasons": [
+    "The animal is not clearly enjoying collecting pebbles. It is just standing near them.",
+    "The animal is an emu, but the prompt requested Yoshi, a different animal."
+  ],
+  "fix": "Revise the prompt to specifically request Yoshi (a dinosaur) actively collecting and appearing to enjoy the smooth pebbles.  Ensure the pose and expression convey enjoyment."
+}

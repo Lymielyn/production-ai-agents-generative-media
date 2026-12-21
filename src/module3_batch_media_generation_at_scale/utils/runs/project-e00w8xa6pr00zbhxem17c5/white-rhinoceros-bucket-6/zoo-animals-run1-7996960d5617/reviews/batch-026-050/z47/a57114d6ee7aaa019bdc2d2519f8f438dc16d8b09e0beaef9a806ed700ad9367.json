@@ -1,0 +1,15 @@
+{
+  "id": "z47",
+  "name": "Koko",
+  "job_id": "aijob-e00y0jtw0gn1x39kfr",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-026-050/cards/z47/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 103,
+  "image_sha256": "60b921e01ffa3e8df801e583105aa292cc9dbd0788f443a17c3046055822a02e",
+  "reasons": [
+    "The anteater is near leaf boats, but is not actively enjoying making them. It's unclear if it's even interacting with them.",
+    "There is lettering/a signature in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to specifically request the anteater *actively* making or playing with the leaf boats, showing enjoyment. Also, explicitly state 'no signatures or lettering' in the 'must not show' section."
+}

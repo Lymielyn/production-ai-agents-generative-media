@@ -1,0 +1,17 @@
+{
+  "id": "z49",
+  "name": "Merry",
+  "job_id": "aijob-e00y0jtw0gn1x39kfr",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-026-050/cards/z49/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 480,
+  "tokens_out": 122,
+  "image_sha256": "6daa5f1faa226e6e3d09c3607532c0ad2a8ed8fcd9ba6a8ab7ff940edcbf6730",
+  "reasons": [
+    "The armadillo is not shown painting.",
+    "The armadillo is not shown enjoying painting.",
+    "Berry colours are not clearly visible as paint or being used for painting.",
+    "There is lettering in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to explicitly state the armadillo is *actively* painting with berries, showing the process and enjoyment.  Specifically request the armadillo be shown holding a berry or with berry juice on its paws/shell.  Also, remove the artist's signature from the prompt to avoid lettering."
+}

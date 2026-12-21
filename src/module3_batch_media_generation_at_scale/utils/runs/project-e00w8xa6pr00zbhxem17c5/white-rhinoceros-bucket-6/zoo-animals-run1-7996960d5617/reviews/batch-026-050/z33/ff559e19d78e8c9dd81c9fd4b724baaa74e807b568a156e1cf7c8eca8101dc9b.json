@@ -1,0 +1,16 @@
+{
+  "id": "z33",
+  "name": "Pebble",
+  "job_id": "aijob-e00y0jtw0gn1x39kfr",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-026-050/cards/z33/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 117,
+  "image_sha256": "61119000b97b717254401373aa3e0fd32ec03d6a65eb9c05acafe2d9cb1c9936",
+  "reasons": [
+    "The animal is a mandrill, but the illustration depicts a monkey.",
+    "The animal is not clearly 'enjoying' the berries, it's just looking at them.",
+    "There is a signature in the bottom right corner, which is lettering and therefore violates the 'Must not show' rule."
+  ],
+  "fix": "Revise the prompt to specifically request a mandrill, emphasize the enjoyment of the berries (e.g., 'eating', 'happily sharing'), and explicitly state 'no signatures or markings'."
+}

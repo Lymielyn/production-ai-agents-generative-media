@@ -1,0 +1,16 @@
+{
+  "id": "z76",
+  "name": "Yuki",
+  "job_id": "aijob-e00m6qnpep7wewydc6",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-076-100/cards/z76/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 478,
+  "tokens_out": 155,
+  "image_sha256": "86b9766deb0bdb157b8f8f57f089811914cf6679945fb3155ba3641df5614c68",
+  "reasons": [
+    "The hippo does not appear to be *enjoying* listening to birdsong - its expression is neutral. The prompt asks for enjoyment to be visible.",
+    "The prompt specifies 'winter birdsong' but the scene doesn't convey a winter setting. There's no snow, ice, or other winter elements.",
+    "There is a signature in the bottom right corner, which is lettering and therefore violates the 'Must not show' requirement."
+  ],
+  "fix": "Revise the prompt to specifically request a happy or peaceful expression on the hippo's face, and add winter elements to the scene (snow, bare trees, etc.). Also, explicitly state 'no signature' in the negative prompt."
+}

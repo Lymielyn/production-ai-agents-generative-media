@@ -1,0 +1,15 @@
+{
+  "id": "z135",
+  "name": "Sorrel",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z135/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 110,
+  "image_sha256": "46dd76ba741f3b8449d8161472d94143c1bfe2d39fb31f56c12b92a499155d57",
+  "reasons": [
+    "The albatross is not clearly shown enjoying or following the moonlight. It is simply standing and looking forward.",
+    "The scene lacks a sense of movement or interaction with the moonlight."
+  ],
+  "fix": "Revise the prompt to specifically request the albatross looking *at* or *towards* the moon, perhaps with a slightly uplifted head or outstretched wings, to convey enjoyment or following. Add elements suggesting movement, like a gentle breeze or a path of light leading towards the moon."
+}

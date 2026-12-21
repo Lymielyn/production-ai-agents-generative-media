@@ -1,0 +1,15 @@
+{
+  "id": "z85",
+  "name": "Ivy",
+  "job_id": "aijob-e00m6qnpep7wewydc6",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-076-100/cards/z85/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 107,
+  "image_sha256": "98679dd384bbf07bc00c1808f200f9cf70437b852c8fd27f57495667b48e85e6",
+  "reasons": [
+    "The animal is not enjoying sniffing cinnamon sticks.",
+    "Lettering and logos are present in the top right corner."
+  ],
+  "fix": "Revise the prompt to explicitly request the pronghorn interacting with cinnamon sticks and to reinforce the 'Must not show' requirement for lettering and logos. For example: 'Storybook scene: Ivy, a pronghorn, happily sniffing a bundle of cinnamon sticks. The scene should be a natural setting. Must not show any lettering or logos.'"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "z167",
+  "name": "Zeke",
+  "job_id": "aijob-e00n0vskebd3adnn9w",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-151-175/cards/z167/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 84,
+  "image_sha256": "295ae12439d83cb5cb985258d284f55142524731f9f9268972a56217275d28db",
+  "reasons": [
+    "The iguana is not making or enjoying leaf boats.",
+    "The scene lacks any indication of boat-making activity or enjoyment of such activity."
+  ],
+  "fix": "Revise the prompt to explicitly request the iguana interacting with leaf boats, such as 'Zeke, a green iguana, happily making and playing with leaf boats in a small pond.'"
+}

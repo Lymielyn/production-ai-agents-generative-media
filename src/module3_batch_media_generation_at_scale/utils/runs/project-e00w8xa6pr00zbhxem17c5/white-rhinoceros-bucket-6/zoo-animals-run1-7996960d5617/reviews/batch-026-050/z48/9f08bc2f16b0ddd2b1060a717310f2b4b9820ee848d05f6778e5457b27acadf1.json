@@ -1,0 +1,15 @@
+{
+  "id": "z48",
+  "name": "Locket",
+  "job_id": "aijob-e00y0jtw0gn1x39kfr",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-026-050/cards/z48/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 478,
+  "tokens_out": 129,
+  "image_sha256": "b9435d70caac36849a292a44037920e7595229f8dca4bf3383494788c3e979d7",
+  "reasons": [
+    "The animal is not enjoying watching the stars appear. There are no stars visible in the image.",
+    "The animal appears to be a badger, not a tamandua."
+  ],
+  "fix": "Revise the prompt to specifically request stars in the night sky and to ensure the animal depicted is a tamandua (also known as a lesser anteater). For example: 'Storybook scene: Locket, a tamandua, enjoying watching the stars appear in a night sky. Must show: the animal looking up at the stars. Must not show: lettering or logos.'"
+}

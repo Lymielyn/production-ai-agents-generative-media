@@ -1,0 +1,16 @@
+{
+  "id": "z129",
+  "name": "Marmalade",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z129/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 83,
+  "image_sha256": "f43617890c82c1c5509652c1fbcd1b38af62533a888621ec047a9eeb2a794c3c",
+  "reasons": [
+    "The goose is not enjoying painting.",
+    "The goose is not using berry colours.",
+    "There is a logo in the bottom right corner."
+  ],
+  "fix": "Regenerate the image, ensuring the goose is actively painting with visible berry colours (e.g., holding a brush with berry juice, having berry-stained feathers). Remove the logo."
+}

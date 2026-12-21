@@ -1,0 +1,15 @@
+{
+  "id": "z39",
+  "name": "Button",
+  "job_id": "aijob-e00y0jtw0gn1x39kfr",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-026-050/cards/z39/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 84,
+  "image_sha256": "2984357bf9c9acc9084d84ef98230ea283c0d983f60f9e9ddb0f76fa179a71ba",
+  "reasons": [
+    "The wallaby is not shown enjoying building tiny nests.",
+    "There are no nests visible in the illustration."
+  ],
+  "fix": "Revise the prompt to explicitly request the wallaby to be shown actively building or interacting with tiny nests. For example: 'Storybook scene: Button, a wallaby, happily building tiny nests out of twigs and leaves.'"
+}

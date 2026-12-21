@@ -1,0 +1,15 @@
+{
+  "id": "z41",
+  "name": "Dotty",
+  "job_id": "aijob-e00y0jtw0gn1x39kfr",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-026-050/cards/z41/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 479,
+  "tokens_out": 93,
+  "image_sha256": "9eaa3194f2145d0a487210a439cd2b418f8ca87045e998921cfb8573b40b7cda",
+  "reasons": [
+    "The animal is not clearly enjoying collecting pebbles; it is simply near them.",
+    "The animal is a kangaroo, not a wallaby."
+  ],
+  "fix": "Revise the prompt to specifically request the wallaby to be *actively* collecting pebbles, perhaps holding one or looking at them with interest. Also, explicitly state 'wallaby' instead of allowing the model to interpret it as a kangaroo."
+}

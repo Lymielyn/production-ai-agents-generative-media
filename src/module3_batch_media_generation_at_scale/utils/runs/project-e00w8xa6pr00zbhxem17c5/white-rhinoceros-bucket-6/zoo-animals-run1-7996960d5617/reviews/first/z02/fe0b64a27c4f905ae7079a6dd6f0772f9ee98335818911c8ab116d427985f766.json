@@ -1,0 +1,15 @@
+{
+  "id": "z02",
+  "name": "Bramble",
+  "job_id": "aijob-e00h89eaxgyq84wfje",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/first/cards/z02/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 79,
+  "image_sha256": "47c43115b82c91bc2463d446a889acc22c94f9be5889f058804f14857f02b5d8",
+  "reasons": [
+    "The panda is not enjoying following sparkling trails.",
+    "There are no sparkling trails in the image."
+  ],
+  "fix": "Revise the prompt to explicitly request sparkling trails that the panda is interacting with, for example: \"Storybook scene: Bramble, a giant panda, happily following sparkling trails through a lush bamboo forest.\""
+}

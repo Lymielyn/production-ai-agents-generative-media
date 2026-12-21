@@ -1,0 +1,15 @@
+{
+  "id": "z133",
+  "name": "Quince",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z133/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 87,
+  "image_sha256": "209c512233d5f7f6fc778309cd30bf27557a138004584ceda9a3c5297e831e80",
+  "reasons": [
+    "The brief asks for 'berry snacks' but the illustration shows apples and cherries.",
+    "There is lettering/a signature in the bottom right corner, which the brief states 'Must not show'."
+  ],
+  "fix": "Regenerate the image, ensuring the swan is shown enjoying berries (strawberries, blueberries, raspberries, etc.) and remove any lettering or logos."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "z150",
+  "name": "Hattie",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z150/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 478,
+  "tokens_out": 109,
+  "image_sha256": "051d1b856b1415ff03b5c67a53bebdf72602616d9138f80e4dc2e73658e52796",
+  "reasons": [
+    "The bird is not clearly enjoying finding the twigs; it's just looking at them.",
+    "The twigs are heart-shaped, but the scene doesn't convey the 'enjoying finding' aspect of the brief."
+  ],
+  "fix": "Revise the prompt to specifically request the bird actively interacting with the heart-shaped twigs, such as holding one in its beak or looking pleased while perched near them. Add details to the bird's expression and posture to show enjoyment."
+}

@@ -1,0 +1,27 @@
+{
+  "z01": {
+    "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/first/cards/z01/illustration.png",
+    "last_modified": "2026-12-21T20:33:45+00:00",
+    "sha256": "bfc273131f844c846a2d007d15e89e2d5aa600b40c5b0db8753280d583a9c07a"
+  },
+  "z02": {
+    "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/first/cards/z02/illustration.png",
+    "last_modified": "2026-12-21T20:33:46+00:00",
+    "sha256": "47c43115b82c91bc2463d446a889acc22c94f9be5889f058804f14857f02b5d8"
+  },
+  "z03": {
+    "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/first/cards/z03/illustration.png",
+    "last_modified": "2026-12-21T20:33:46+00:00",
+    "sha256": "1183479d2437cca2d33941a5c39e5eeeee3ffc02c1cf65bfd4c86a5a1e3639a4"
+  },
+  "z04": {
+    "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/first/cards/z04/illustration.png",
+    "last_modified": "2026-12-21T20:33:47+00:00",
+    "sha256": "12e8fd97a3881d2fd70d0d35aadd8c0e4e94d67e6b7cee8e080f9878cc4aee68"
+  },
+  "z05": {
+    "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/first/cards/z05/illustration.png",
+    "last_modified": "2026-12-21T20:33:48+00:00",
+    "sha256": "f505f15643a108629701945b33a19ba1b7b9e2ef3b8189f358f1806730f13744"
+  }
+}

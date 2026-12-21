@@ -1,0 +1,52 @@
+{
+  "completed": 25,
+  "completed_before_interruption": [
+    "z01",
+    "z02",
+    "z03",
+    "z04",
+    "z05"
+  ],
+  "cost": {
+    "basis": "one GPU per Job, create-to-finish elapsed time, fixed example rates",
+    "gpu_hours_estimate": 0.2591,
+    "on_demand_usd_estimate": 1.1659,
+    "on_demand_usd_per_hour": 4.5,
+    "saved_usd_estimate": 0.6426,
+    "spot_usd_estimate": 0.5234,
+    "spot_usd_per_hour": 2.02
+  },
+  "drawn_on_resume": [
+    "z06",
+    "z07",
+    "z08",
+    "z09",
+    "z10",
+    "z11",
+    "z12",
+    "z13",
+    "z14",
+    "z15",
+    "z16",
+    "z17",
+    "z18",
+    "z19",
+    "z20",
+    "z21",
+    "z22",
+    "z23",
+    "z24",
+    "z25"
+  ],
+  "job_states": {
+    "first": "CANCELLED",
+    "resume": "COMPLETED"
+  },
+  "jobs": {
+    "first": "aijob-e00q773dhey0cbx6n5",
+    "resume": "aijob-e00m4539dy04vac98p"
+  },
+  "regenerated_count": 0,
+  "regenerated_ids": [],
+  "run_id": "stop-resume-run9-9d710676a5b4"
+}

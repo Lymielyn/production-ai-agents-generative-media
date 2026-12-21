@@ -1,0 +1,15 @@
+{
+  "id": "z12",
+  "name": "Lumi",
+  "job_id": "aijob-e00x31n45z7yz12ep7",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/resume/cards/z12/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 86,
+  "image_sha256": "d6ac1cdd16ef56e05031d2d84c7ba4e255df6856cc6791b31bd3ec0f195833a3",
+  "reasons": [
+    "The illustration shows a lone wolf, and does not depict the animal enjoying making new friends.",
+    "There are no other animals present to show Lumi making new friends."
+  ],
+  "fix": "Revise the prompt to include other animals interacting with the wolf, demonstrating friendship. For example: 'Lumi, a grey wolf, happily playing with a group of forest animals.'"
+}

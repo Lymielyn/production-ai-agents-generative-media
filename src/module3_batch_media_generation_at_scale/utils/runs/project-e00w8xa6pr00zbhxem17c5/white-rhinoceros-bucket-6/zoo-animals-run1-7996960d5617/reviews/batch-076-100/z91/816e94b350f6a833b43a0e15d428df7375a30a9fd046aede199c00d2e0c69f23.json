@@ -1,0 +1,12 @@
+{
+  "id": "z91",
+  "name": "Opal",
+  "job_id": "aijob-e00m6qnpep7wewydc6",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-076-100/cards/z91/illustration.png",
+  "verdict": "PASS",
+  "tokens_in": 477,
+  "tokens_out": 26,
+  "image_sha256": "8caf8eb9d542b0700da3b03b8558a72d31f46830e20550a9465b43df5b46748e",
+  "reasons": [],
+  "fix": "The illustration meets all requirements of the brief."
+}

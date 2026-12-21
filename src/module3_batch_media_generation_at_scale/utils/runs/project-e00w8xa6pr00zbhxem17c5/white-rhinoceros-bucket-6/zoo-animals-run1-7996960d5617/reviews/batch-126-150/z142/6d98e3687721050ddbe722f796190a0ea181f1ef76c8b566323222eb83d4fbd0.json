@@ -1,0 +1,15 @@
+{
+  "id": "z142",
+  "name": "Zola",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z142/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 100,
+  "image_sha256": "647b58ff0e1fc1dc5da0e0e123f67187533b898b8766ed09f15084f544b5257c",
+  "reasons": [
+    "The cassowary is not enjoying following sparkling trails.",
+    "There are no sparkling trails visible in the image."
+  ],
+  "fix": "Revise the prompt to specifically request the cassowary following or interacting with sparkling trails. For example: 'Storybook scene: Zola, a cassowary, happily following a trail of sparkling dust. Must show: the animal enjoying following sparkling trails. Must not show: lettering or logos.'"
+}

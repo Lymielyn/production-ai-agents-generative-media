@@ -1,0 +1,15 @@
+{
+  "id": "z90",
+  "name": "Nutmeg",
+  "job_id": "aijob-e00m6qnpep7wewydc6",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-076-100/cards/z90/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 478,
+  "tokens_out": 101,
+  "image_sha256": "36ff0a9c67e08f5ecad2d19be3ee05845a0691a5be977cc5a7a0f3cf538389b0",
+  "reasons": [
+    "The animal is not enjoying finding heart-shaped twigs. It is simply standing near some twigs and nuts.",
+    "There are no heart-shaped twigs visible in the illustration."
+  ],
+  "fix": "Revise the prompt to specifically request the goat interacting with heart-shaped twigs in a way that conveys enjoyment (e.g., nibbling, holding, looking at with interest).  Ensure heart-shaped twigs are clearly present in the scene."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "z57",
+  "name": "Bram",
+  "job_id": "aijob-e00n296dndmpg6beyf",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-051-075/cards/z57/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 133,
+  "image_sha256": "a196bc7723501b6bfa27850bcfb6f205ffdaf8c4091c58239ec582fc6698cbd7",
+  "reasons": [
+    "The otter is not shown gathering pinecones, nor is it clearly enjoying doing so. It is simply sitting near one.",
+    "The prompt specifies a 'storybook scene' which implies a more illustrative or narrative quality than is present in the image."
+  ],
+  "fix": "Revise the prompt to specifically request the otter *actively* gathering or playing with pinecones, and to emphasize a storybook illustration style. For example: 'A charming storybook illustration of Bram, a sea otter, happily gathering pinecones on a rocky shore. The otter should be actively holding or arranging pinecones, looking content.'"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "z177",
+  "name": "Jem",
+  "job_id": "aijob-e00n0y8fxr8b43df7f",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-176-200/cards/z177/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 162,
+  "image_sha256": "fee2fc3ea2df8701de75e314d2103c9d7a9b564a38a8f93de27d5ac29818aa68",
+  "reasons": [
+    "The frog is holding a pinecone, but is not clearly *enjoying* gathering them. The scene lacks a sense of active gathering or enjoyment.",
+    "The frog is a poison dart frog, but the illustration doesn't strongly convey that. It looks more like a generic frog."
+  ],
+  "fix": "Revise the prompt to emphasize the frog actively gathering pinecones with a joyful expression. Add details to the frog's appearance to more clearly identify it as a poison dart frog (e.g., more vibrant colors, specific markings).  For example: 'Storybook scene: Jem, a brightly colored poison dart frog, happily gathering pinecones in a lush forest. Show Jem actively collecting pinecones, looking pleased with its work.'"
+}

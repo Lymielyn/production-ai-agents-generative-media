@@ -1,0 +1,15 @@
+{
+  "id": "z110",
+  "name": "Pecan",
+  "job_id": "aijob-e00avb7aj7fpvhe9r7",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-101-125/cards/z110/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 118,
+  "image_sha256": "d0dfafc156625a649ad37ef04899339f684723b554177bfe20c3abe696b0afd2",
+  "reasons": [
+    "The flamingo is near heart-shaped objects, but they are not twigs. The prompt specifically requests heart-shaped *twigs*.",
+    "The flamingo does not appear to be *enjoying* finding the hearts; it is simply standing near them."
+  ],
+  "fix": "Revise the prompt to explicitly state the flamingo is interacting with the twigs in a joyful manner, e.g., 'Pecan, a flamingo, happily discovering and holding heart-shaped twigs.' Also, ensure the hearts are clearly depicted as twigs."
+}

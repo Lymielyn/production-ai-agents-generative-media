@@ -1,0 +1,14 @@
+{
+  "id": "z137",
+  "name": "Una",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z137/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 131,
+  "image_sha256": "4725d1900c3ef43001dd1ae939a61ec8e991a47de50efdfde821d0dc6a2a2e29",
+  "reasons": [
+    "The animal is a cormorant, but the brief specifies 'Una, a cormorant'. The illustration does not convey 'enjoying gathering pinecones' - it simply shows a pinecone on the bird's beak. There is a signature in the bottom right corner, which is lettering and violates the 'Must not show' requirement."
+  ],
+  "fix": "Revise the prompt to emphasize Una's enjoyment of gathering pinecones, perhaps by showing her with multiple pinecones or a more expressive pose. Remove the signature or instruct the model to avoid including any lettering or logos."
+}

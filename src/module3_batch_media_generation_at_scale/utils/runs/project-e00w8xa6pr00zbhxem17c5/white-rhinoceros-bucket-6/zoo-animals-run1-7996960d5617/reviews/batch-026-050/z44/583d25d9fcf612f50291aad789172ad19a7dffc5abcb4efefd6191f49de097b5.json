@@ -1,0 +1,15 @@
+{
+  "id": "z44",
+  "name": "Gingersnap",
+  "job_id": "aijob-e00y0jtw0gn1x39kfr",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-026-050/cards/z44/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 478,
+  "tokens_out": 132,
+  "image_sha256": "77d4e0edcc46d2fcd2ef9d6d846ec472bb4687ec3b5ccbfa00579d0a505f45c2",
+  "reasons": [
+    "The echidna does not appear to be *enjoying* watching the snowflakes. Its expression is neutral, and it's not clearly looking *at* the snowflakes. It just appears to be standing in the snow.",
+    "There is lettering/a signature in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to specifically request an expression of enjoyment (e.g., 'Gingersnap, an echidna, looking up with a happy expression as snowflakes land on its nose'). Also, add 'no signature' to the 'Must not show' section."
+}

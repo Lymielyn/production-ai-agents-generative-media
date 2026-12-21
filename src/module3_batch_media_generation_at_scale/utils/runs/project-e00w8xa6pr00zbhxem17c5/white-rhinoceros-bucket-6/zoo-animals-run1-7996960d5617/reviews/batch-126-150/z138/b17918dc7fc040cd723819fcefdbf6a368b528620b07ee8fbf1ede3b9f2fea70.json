@@ -1,0 +1,15 @@
+{
+  "id": "z138",
+  "name": "Violet",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z138/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 478,
+  "tokens_out": 103,
+  "image_sha256": "e6e64a1acaaeab6b52c5786275b6b66b15263418201e265a7fe372867108f40b",
+  "reasons": [
+    "The illustration does not show the animal enjoying finding the cosiest nooks. It's just a pelican standing in a field.",
+    "There is lettering/a signature in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to specifically request the pelican in a cosy nook, such as nestled amongst branches or in a sheltered spot.  Also, explicitly state 'no signature' or 'no text' to avoid the lettering."
+}

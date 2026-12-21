@@ -1,0 +1,14 @@
+{
+  "id": "z51",
+  "name": "Orbie",
+  "job_id": "aijob-e00n296dndmpg6beyf",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-051-075/cards/z51/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 54,
+  "image_sha256": "e57063870941e2ff8f403b42c028b586fd9c24018d659f0a34f6d55a75ce346d",
+  "reasons": [
+    "There is a signature/logo in the bottom right corner of the image."
+  ],
+  "fix": "Regenerate the image and specifically instruct the model to not include any lettering, signatures, or logos."
+}

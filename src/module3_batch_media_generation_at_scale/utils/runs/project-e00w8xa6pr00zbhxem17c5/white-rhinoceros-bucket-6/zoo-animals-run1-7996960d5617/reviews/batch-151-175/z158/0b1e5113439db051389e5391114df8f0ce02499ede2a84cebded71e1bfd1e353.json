@@ -1,0 +1,15 @@
+{
+  "id": "z158",
+  "name": "Pippa",
+  "job_id": "aijob-e00n0vskebd3adnn9w",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-151-175/cards/z158/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 480,
+  "tokens_out": 100,
+  "image_sha256": "3865e0569f9f02236f3aa849e27a877c54d8b6baf527732bb5d741c95bc2962f",
+  "reasons": [
+    "The illustration shows the lyrebird standing, but does not depict it enjoying finding cosy nooks as requested in the brief.",
+    "There is a signature visible in the bottom right corner, which violates the 'Must not show' requirement."
+  ],
+  "fix": "Regenerate the image, ensuring the lyrebird is shown in a cosy nook (e.g., nestled amongst leaves, in a hollow log). Remove the signature."
+}

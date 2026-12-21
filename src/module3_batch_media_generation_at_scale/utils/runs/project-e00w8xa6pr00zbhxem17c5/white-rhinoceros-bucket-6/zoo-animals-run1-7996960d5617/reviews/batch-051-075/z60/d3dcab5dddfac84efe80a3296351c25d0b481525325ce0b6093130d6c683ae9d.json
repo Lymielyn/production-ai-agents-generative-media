@@ -1,0 +1,15 @@
+{
+  "id": "z60",
+  "name": "Elio",
+  "job_id": "aijob-e00n296dndmpg6beyf",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-051-075/cards/z60/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 115,
+  "image_sha256": "44d11e72311f738c43d8735bb80e5371360b0a134269bab22d7b4a9361136bea",
+  "reasons": [
+    "The animal is not enjoying dancing; it is simply sitting/standing with leaves falling around it.",
+    "The prompt asks for the animal to be *dancing* in falling leaves, which is not depicted."
+  ],
+  "fix": "Revise the prompt to specifically request a dynamic pose showing the honey badger actively dancing, perhaps with paws raised or in mid-leap, amidst falling leaves. For example: 'Storybook scene: Elio, a honey badger, joyfully dancing in a swirl of falling autumn leaves.'"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "z03",
+  "name": "Clover",
+  "job_id": "aijob-e00h89eaxgyq84wfje",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/first/cards/z03/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 478,
+  "tokens_out": 88,
+  "image_sha256": "1183479d2437cca2d33941a5c39e5eeeee3ffc02c1cf65bfd4c86a5a1e3639a4",
+  "reasons": [
+    "The elephant is not curling up with a warm blanket.",
+    "The scene does not depict the animal enjoying the blanket."
+  ],
+  "fix": "Revise the prompt to explicitly request the elephant to be curled up *with* a warm blanket, and enjoying it. For example: \"Storybook scene: Clover, a Asian elephant, curled up and enjoying a warm blanket.\""
+}

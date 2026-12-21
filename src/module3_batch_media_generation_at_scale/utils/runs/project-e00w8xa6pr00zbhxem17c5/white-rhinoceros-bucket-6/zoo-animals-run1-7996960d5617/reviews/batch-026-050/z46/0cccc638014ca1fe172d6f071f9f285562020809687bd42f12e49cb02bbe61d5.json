@@ -1,0 +1,15 @@
+{
+  "id": "z46",
+  "name": "Jellybean",
+  "job_id": "aijob-e00y0jtw0gn1x39kfr",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-026-050/cards/z46/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 479,
+  "tokens_out": 96,
+  "image_sha256": "bf7e760d8c830144b9301da31591a7f3cae27760ccf0a5991fcfdbf9b6001e47",
+  "reasons": [
+    "The sloth is reading a book, not discovering flowers.",
+    "The prompt specifies a two-toed sloth, but this appears to be a three-toed sloth."
+  ],
+  "fix": "Revise the prompt to specifically request the sloth interacting with flowers, such as smelling, reaching for, or looking at them. Also, explicitly state 'two-toed sloth' to ensure the correct number of toes."
+}

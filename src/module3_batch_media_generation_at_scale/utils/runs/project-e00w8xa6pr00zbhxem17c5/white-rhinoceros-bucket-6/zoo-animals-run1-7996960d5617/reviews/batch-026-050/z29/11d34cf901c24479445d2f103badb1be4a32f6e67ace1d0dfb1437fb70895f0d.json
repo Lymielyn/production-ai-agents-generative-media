@@ -1,0 +1,16 @@
+{
+  "id": "z29",
+  "name": "Dewdrop",
+  "job_id": "aijob-e00y0jtw0gn1x39kfr",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-026-050/cards/z29/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 479,
+  "tokens_out": 103,
+  "image_sha256": "000a55969aff280eb1084b62f08f46d3b06f7be2efec338ddd8ec2660a2d431a",
+  "reasons": [
+    "The monkey is not enjoying painting.",
+    "There are no visible berry colours being used for painting.",
+    "There is no evidence of painting happening at all."
+  ],
+  "fix": "Revise the prompt to explicitly show the monkey actively painting with berry colours. For example: 'Storybook scene: Dewdrop, a capuchin monkey painting a picture with bright berry colours on a large leaf. The monkey should look joyful and engaged in the painting process.'"
+}

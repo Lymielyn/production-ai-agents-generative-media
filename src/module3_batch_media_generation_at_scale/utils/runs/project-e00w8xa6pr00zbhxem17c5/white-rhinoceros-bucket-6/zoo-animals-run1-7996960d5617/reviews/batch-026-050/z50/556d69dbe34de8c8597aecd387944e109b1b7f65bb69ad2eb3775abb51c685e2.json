@@ -1,0 +1,15 @@
+{
+  "id": "z50",
+  "name": "Noodle",
+  "job_id": "aijob-e00y0jtw0gn1x39kfr",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-026-050/cards/z50/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 479,
+  "tokens_out": 108,
+  "image_sha256": "80acc3163ac19eeb3a8670d0fbb07e77cbd9249e9e5891552960ab1589364417",
+  "reasons": [
+    "The animal is not clearly enjoying finding heart-shaped twigs. It's just standing near one.",
+    "There is a signature/logo in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to specifically request the capybara interacting with the heart-shaped twig in a way that conveys enjoyment (e.g., holding it, looking at it with interest). Also, explicitly state 'no signature' or 'no artist marks' to avoid the logo."
+}

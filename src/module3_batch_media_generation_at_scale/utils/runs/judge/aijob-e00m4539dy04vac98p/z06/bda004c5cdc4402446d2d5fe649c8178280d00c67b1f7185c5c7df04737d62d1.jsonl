@@ -1,0 +1,3 @@
+{"tokens_in": 0, "tokens_out": 0, "review": null}
+{"tokens_in": 0, "tokens_out": 0, "review": null}
+{"tokens_in": 474, "tokens_out": 122, "review": {"verdict": "RETRY", "reasons": ["The zebra is not clearly 'enjoying discovering' the flowers. It's just standing near them. The scene lacks a sense of interaction or delight.", "The flowers are present, but they don't appear 'hidden' - they are quite visible."], "fix": "Revise the prompt to specifically request the zebra interacting with the flowers (e.g., sniffing, nudging with its nose, or looking at them with curiosity). Also, ask for some flowers to be partially obscured by foliage to create a sense of discovery.", "tokens_in": 474, "tokens_out": 122}}

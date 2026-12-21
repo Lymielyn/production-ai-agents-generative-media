@@ -1,0 +1,15 @@
+{
+  "id": "z185",
+  "name": "Sunny",
+  "job_id": "aijob-e00n0y8fxr8b43df7f",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-176-200/cards/z185/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 111,
+  "image_sha256": "39ceca9eaa935519167e8b06d30559c1973a7b8d8e016096492b73d965cd28db",
+  "reasons": [
+    "The animal is not sniffing cinnamon sticks.",
+    "Cinnamon sticks are not present in the image."
+  ],
+  "fix": "Revise the prompt to explicitly include cinnamon sticks near the frog's nose, and ensure the frog is positioned as if sniffing them. For example: \"Storybook scene: Sunny, a glass frog enjoying sniffing cinnamon sticks. The frog is leaning towards a bundle of cinnamon sticks, with its nose close to them. Sunny, bright lighting, no lettering or logos.\""
+}

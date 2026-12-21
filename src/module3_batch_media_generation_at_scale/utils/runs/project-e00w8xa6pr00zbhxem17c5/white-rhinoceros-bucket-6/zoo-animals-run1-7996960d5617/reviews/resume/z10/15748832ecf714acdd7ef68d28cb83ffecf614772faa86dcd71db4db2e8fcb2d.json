@@ -1,0 +1,15 @@
+{
+  "id": "z10",
+  "name": "Juniper",
+  "job_id": "aijob-e00x31n45z7yz12ep7",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/resume/cards/z10/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 96,
+  "image_sha256": "0fb1153d2f6e6eeca932ebfec64834b05fb2593a0b103880fb923a84dbb9f399",
+  "reasons": [
+    "The fox is not clearly enjoying finding the heart-shaped twigs; it's just sitting near them.",
+    "There are very few heart-shaped twigs visible."
+  ],
+  "fix": "Revise the prompt to specifically request the fox interacting with the heart-shaped twigs in a joyful way (e.g., holding one, looking at one with interest). Increase the number of heart-shaped twigs in the scene."
+}

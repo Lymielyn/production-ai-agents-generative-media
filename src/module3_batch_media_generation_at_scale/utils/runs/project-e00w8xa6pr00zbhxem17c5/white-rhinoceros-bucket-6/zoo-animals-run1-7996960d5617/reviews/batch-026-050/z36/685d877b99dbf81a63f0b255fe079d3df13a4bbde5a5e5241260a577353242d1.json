@@ -1,0 +1,15 @@
+{
+  "id": "z36",
+  "name": "Sprout",
+  "job_id": "aijob-e00y0jtw0gn1x39kfr",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-026-050/cards/z36/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 478,
+  "tokens_out": 131,
+  "image_sha256": "79eb3939fea729eb0592cf9f096dcb3a1f29c80d7f045950cfec1d8a2462b024",
+  "reasons": [
+    "The wombat is not shown enjoying listening to winter birdsong. There are no birds visible, and the wombat's expression doesn't convey listening to birdsong.",
+    "There is a signature in the bottom right corner, which is lettering and therefore violates the 'Must not show' requirement."
+  ],
+  "fix": "Revise the prompt to explicitly request birds in the scene and a more engaged expression on the wombat's face (e.g., head tilted up, eyes closed in enjoyment). Also, add 'no signature' to the 'Must not show' list."
+}

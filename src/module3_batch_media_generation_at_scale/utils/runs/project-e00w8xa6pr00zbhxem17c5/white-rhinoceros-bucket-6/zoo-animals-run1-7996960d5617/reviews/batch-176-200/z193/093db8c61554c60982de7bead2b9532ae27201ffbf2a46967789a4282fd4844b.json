@@ -1,0 +1,15 @@
+{
+  "id": "z193",
+  "name": "Amos",
+  "job_id": "aijob-e00n0y8fxr8b43df7f",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-176-200/cards/z193/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 132,
+  "image_sha256": "adfa5e83ced73662015bf198dc2204f116d36d9832c891944c97f351321b1e5d",
+  "reasons": [
+    "The snake is near berries, but is not actively 'enjoying sharing' them. It's not clear the snake is interacting with the berries in a way that suggests enjoyment or sharing.",
+    "There is a signature ('Ams') in the bottom right corner, which is lettering and violates the 'Must not show' requirement."
+  ],
+  "fix": "Revise the prompt to specifically request the snake *eating* or *offering* berries to another creature, or actively interacting with them in a joyful way. Also, add 'no signature' to the 'Must not show' list."
+}

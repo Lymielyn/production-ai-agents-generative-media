@@ -1,0 +1,15 @@
+{
+  "id": "z143",
+  "name": "Arlo",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z143/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 478,
+  "tokens_out": 86,
+  "image_sha256": "b18ff9758b0f9d26b7d9a1a205a2ed42f71347c807eb7fffda8b62c32d389dbe",
+  "reasons": [
+    "The animal is not enjoying curling up with a warm blanket.",
+    "The animal is standing, not curling up."
+  ],
+  "fix": "Revise the prompt to specifically request the ostrich curled up with a warm blanket. For example: \"Storybook scene: Arlo, a ostrich, curled up and enjoying a warm blanket. Must not show: lettering or logos.\" "
+}

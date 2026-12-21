@@ -1,0 +1,15 @@
+{
+  "id": "z79",
+  "name": "Chutney",
+  "job_id": "aijob-e00m6qnpep7wewydc6",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-076-100/cards/z79/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 80,
+  "image_sha256": "d25c7720d583e007bff8d89ca783f9f31b553c5ffb5b3633cde0423f0a3a7ca3",
+  "reasons": [
+    "The animal is not shown enjoying building tiny nests.",
+    "There is a signature/logo in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to explicitly request the tapir actively building or interacting with tiny nests. Also, add 'no signature' or 'no logos' to the 'Must not show' section."
+}

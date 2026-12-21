@@ -1,0 +1,15 @@
+{
+  "id": "z100",
+  "name": "Bumble",
+  "job_id": "aijob-e00m6qnpep7wewydc6",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-076-100/cards/z100/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 66,
+  "image_sha256": "b493a2a8211e3cbeb6d9274365556a4f022964bca27c52e1f66dcab2e68918ed",
+  "reasons": [
+    "The kingfisher is not depicted as dancing.",
+    "The scene does not clearly convey enjoyment."
+  ],
+  "fix": "Revise the prompt to specifically request a dynamic pose showing the kingfisher actively dancing or leaping amongst the falling leaves, and to emphasize a joyful expression."
+}

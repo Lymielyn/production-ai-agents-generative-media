@@ -1,0 +1,16 @@
+{
+  "id": "z195",
+  "name": "Cleo",
+  "job_id": "aijob-e00n0y8fxr8b43df7f",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-176-200/cards/z195/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 161,
+  "image_sha256": "de240ad47091032616458a179f5903eb8e53b1cb01ce747795140037f8ff0e84",
+  "reasons": [
+    "The snake does not appear to be 'enjoying' the moonlight; its expression is more intense/aggressive than peaceful.",
+    "The prompt asks for a 'racer snake' but the illustration doesn't emphasize speed or racing characteristics.",
+    "There is a signature in the bottom right corner, which violates the 'Must not show' requirement."
+  ],
+  "fix": "Revise the prompt to specifically request a peaceful expression on the snake's face, emphasize a sleek, streamlined body shape to convey 'racer' characteristics, and explicitly state 'no signature' or 'no lettering'. For example: 'Storybook scene: Cleo, a sleek blue racer snake with a peaceful expression, enjoying following the moonlight. No signature or lettering.'"
+}

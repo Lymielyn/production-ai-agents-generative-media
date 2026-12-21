@@ -1,0 +1,15 @@
+{
+  "id": "z11",
+  "name": "Kip",
+  "job_id": "aijob-e00x31n45z7yz12ep7",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/resume/cards/z11/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 93,
+  "image_sha256": "e52ec0725fd377637044a0e22d8765a4f9c048b88d05f8c524c84b3dbfd623a6",
+  "reasons": [
+    "There is lettering visible in the bottom left corner of the image.",
+    "The fox is not actively *enjoying* sorting the buttons, it is simply sitting near them."
+  ],
+  "fix": "Remove the lettering. Revise the prompt to emphasize the fox actively sorting and enjoying the buttons, perhaps by specifying an action like 'Kip, a red fox, happily sorting colourful buttons with a smile.'"
+}

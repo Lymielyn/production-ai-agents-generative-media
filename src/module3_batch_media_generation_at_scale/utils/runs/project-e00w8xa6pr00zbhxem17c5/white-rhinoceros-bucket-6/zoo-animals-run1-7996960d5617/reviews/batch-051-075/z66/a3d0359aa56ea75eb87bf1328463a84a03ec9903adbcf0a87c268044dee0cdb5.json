@@ -1,0 +1,12 @@
+{
+  "id": "z66",
+  "name": "Kestrel",
+  "job_id": "aijob-e00n296dndmpg6beyf",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-051-075/cards/z66/illustration.png",
+  "verdict": "PASS",
+  "tokens_in": 476,
+  "tokens_out": 41,
+  "image_sha256": "dfa36132da362c37a0d9bdc7a47b70219e734954f9a59bd943b745c97f10a28f",
+  "reasons": [],
+  "fix": "The illustration successfully depicts a flying squirrel (Kestrel) interacting with flowers, and there are no visible logos or lettering."
+}

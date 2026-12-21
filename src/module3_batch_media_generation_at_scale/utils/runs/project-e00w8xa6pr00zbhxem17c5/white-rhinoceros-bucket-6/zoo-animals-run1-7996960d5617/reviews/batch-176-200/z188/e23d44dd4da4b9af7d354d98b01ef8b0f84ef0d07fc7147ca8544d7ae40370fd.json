@@ -1,0 +1,15 @@
+{
+  "id": "z188",
+  "name": "Vivi",
+  "job_id": "aijob-e00n0y8fxr8b43df7f",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-176-200/cards/z188/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 137,
+  "image_sha256": "15d19e9e9484645e2978ff6b017f748227fa8316434ecad62d8a6b7ac97f4766",
+  "reasons": [
+    "The prompt asks for the animal to be enjoying watching the stars appear, but there are no stars visible in the image.",
+    "The prompt specifies a king cobra, but the illustration doesn't clearly convey the 'king' aspect (hood not fully flared, etc.)."
+  ],
+  "fix": "Revise the prompt to explicitly request stars in the night sky and emphasize the cobra's hood being flared to clearly show it is a king cobra. For example: 'Storybook scene: Vivi, a king cobra with a flared hood, enjoying watching a night sky full of stars appear. Must not show lettering or logos.'"
+}

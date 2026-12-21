@@ -1,0 +1,12 @@
+{
+  "id": "z126",
+  "name": "Juno",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z126/illustration.png",
+  "verdict": "PASS",
+  "tokens_in": 476,
+  "tokens_out": 26,
+  "image_sha256": "c08a36df45a04a569eae4ffe61616e2aefb9bd9c9857b08b003550bd4ab302a2",
+  "reasons": [],
+  "fix": "The illustration meets all requirements of the brief."
+}

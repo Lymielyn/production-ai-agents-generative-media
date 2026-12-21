@@ -1,0 +1,15 @@
+{
+  "id": "z147",
+  "name": "Enzo",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z147/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 121,
+  "image_sha256": "3a10e34bc2da09a52a126b32d8e69b3776a2b4fc2e8391e957c03094b7847039",
+  "reasons": [
+    "The woodpecker is near a leaf boat, but is not clearly *enjoying* making it. The scene lacks a sense of activity or engagement with the boat-making process.",
+    "There is lettering/a signature in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to emphasize the woodpecker actively engaged in the process of making a leaf boat \u2013 perhaps holding a leaf, pecking at it, or pushing a boat into water. Explicitly state 'no signature' or 'no lettering' in the negative prompt."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "z05",
+  "name": "Echo",
+  "job_id": "aijob-e00h89eaxgyq84wfje",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/first/cards/z05/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 474,
+  "tokens_out": 103,
+  "image_sha256": "f505f15643a108629701945b33a19ba1b7b9e2ef3b8189f358f1806730f13744",
+  "reasons": [
+    "The giraffe is not enjoying sniffing cinnamon sticks.",
+    "Cinnamon sticks are not present in the illustration."
+  ],
+  "fix": "Revise the prompt to explicitly include cinnamon sticks near the giraffe's nose, and ensure the giraffe's pose suggests it is sniffing them. For example: 'Storybook scene: Echo, a giraffe, happily sniffing cinnamon sticks. Must show: the animal enjoying sniffing cinnamon sticks. Must not show: lettering or logos.'"
+}

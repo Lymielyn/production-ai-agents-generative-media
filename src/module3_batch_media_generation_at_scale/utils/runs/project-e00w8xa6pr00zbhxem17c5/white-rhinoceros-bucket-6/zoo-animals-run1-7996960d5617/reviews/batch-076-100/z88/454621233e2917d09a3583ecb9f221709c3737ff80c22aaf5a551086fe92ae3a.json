@@ -1,0 +1,15 @@
+{
+  "id": "z88",
+  "name": "Lolly",
+  "job_id": "aijob-e00m6qnpep7wewydc6",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-076-100/cards/z88/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 151,
+  "image_sha256": "fe9c8e96ed3c92217746803db3f078f86be187169b195f434f88d7c02269c34e",
+  "reasons": [
+    "The ibex is looking directly at the viewer, not 'enjoying watching the stars appear'. The pose doesn't convey a sense of wonder or observation of the night sky.",
+    "The stars are present, but the composition doesn't emphasize the ibex's connection to them. It feels more like the ibex is simply *in* a starry scene, not actively watching them."
+  ],
+  "fix": "Revise the prompt to specifically request the ibex looking upwards, with a relaxed or curious expression, towards the stars.  Add details like a slightly tilted head or a soft gaze.  Consider adding a more dramatic sky with more prominent stars to draw the eye upwards."
+}

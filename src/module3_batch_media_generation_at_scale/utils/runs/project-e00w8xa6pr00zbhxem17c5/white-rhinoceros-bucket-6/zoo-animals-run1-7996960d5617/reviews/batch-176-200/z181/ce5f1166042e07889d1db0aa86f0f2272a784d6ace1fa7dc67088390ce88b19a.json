@@ -1,0 +1,15 @@
+{
+  "id": "z181",
+  "name": "Nelson",
+  "job_id": "aijob-e00n0y8fxr8b43df7f",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-176-200/cards/z181/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 106,
+  "image_sha256": "3c0a920253c619e16cad293765fc263aeda59ed46acd129aec62dbff94b282cf",
+  "reasons": [
+    "The animal is sitting *on* a rock, not collecting pebbles.",
+    "The animal is not clearly *enjoying* collecting pebbles; it's just sitting on a rock with pebbles nearby."
+  ],
+  "fix": "Revise the prompt to specifically request the salamander actively collecting pebbles, and show a more expressive pose indicating enjoyment. For example: 'Nelson, a fire salamander, happily collecting smooth pebbles. He is carefully picking them up and arranging them.'"
+}

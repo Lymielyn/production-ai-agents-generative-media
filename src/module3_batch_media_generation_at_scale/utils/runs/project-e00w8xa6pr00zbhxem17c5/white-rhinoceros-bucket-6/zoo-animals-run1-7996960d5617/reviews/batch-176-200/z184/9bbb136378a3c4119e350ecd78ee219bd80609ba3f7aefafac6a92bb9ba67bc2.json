@@ -1,0 +1,15 @@
+{
+  "id": "z184",
+  "name": "Roo",
+  "job_id": "aijob-e00n0y8fxr8b43df7f",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-176-200/cards/z184/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 114,
+  "image_sha256": "d76328693200b13c8ac89928b202023a8251beddb6f31f5661c1cd8711ef81f7",
+  "reasons": [
+    "The frog does not appear to be *enjoying* watching the snowflakes. Its expression is neutral.",
+    "The snowflakes are present, but the composition doesn't emphasize the frog watching them fall."
+  ],
+  "fix": "Revise the prompt to specifically request a joyful or curious expression on the frog's face, and to emphasize the frog looking *up* at the falling snowflakes. For example: 'Roo, a tree frog, looking up with a joyful expression as snowflakes land on his nose.'"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "z166",
+  "name": "Yara",
+  "job_id": "aijob-e00n0vskebd3adnn9w",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-151-175/cards/z166/illustration.png",
+  "verdict": "PASS",
+  "tokens_in": 476,
+  "tokens_out": 47,
+  "image_sha256": "9aca157dbaaee632105efc7133d00ab27438374f85aec7c85d4c825d7d71b451",
+  "reasons": [],
+  "fix": "The illustration meets all requirements. The komodo dragon is present and surrounded by flowers, suggesting discovery and enjoyment. There are no visible logos or lettering."
+}

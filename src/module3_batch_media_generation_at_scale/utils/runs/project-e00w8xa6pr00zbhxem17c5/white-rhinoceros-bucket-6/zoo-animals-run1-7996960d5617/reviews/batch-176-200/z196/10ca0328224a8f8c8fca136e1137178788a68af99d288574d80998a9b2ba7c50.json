@@ -1,0 +1,15 @@
+{
+  "id": "z196",
+  "name": "Dudley",
+  "job_id": "aijob-e00n0y8fxr8b43df7f",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-176-200/cards/z196/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 480,
+  "tokens_out": 110,
+  "image_sha256": "8f3aab46ed46e3ed52d9efd1c8f5a51c9b03b14c13dc02ed7cf2527b32420cc7",
+  "reasons": [
+    "The illustration does not show the animal enjoying listening to winter birdsong. There are no birds visible, nor any indication the snake is listening to them.",
+    "There is a signature ('Dusik') visible, which is lettering and therefore violates the 'Must not show' requirement."
+  ],
+  "fix": "Revise the prompt to include visible birds and ensure no lettering or logos are present in the illustration. Specifically, add 'with small winter birds perched on branches nearby' to the prompt."
+}

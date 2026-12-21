@@ -1,0 +1,12 @@
+{
+  "id": "z175",
+  "name": "Harvey",
+  "job_id": "aijob-e00n0vskebd3adnn9w",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-151-175/cards/z175/illustration.png",
+  "verdict": "PASS",
+  "tokens_in": 475,
+  "tokens_out": 26,
+  "image_sha256": "d129eae689bdd9372b8844a81a0c499be51719c10edbbd0f4778bc12e5880a9d",
+  "reasons": [],
+  "fix": "The illustration meets all requirements of the brief."
+}

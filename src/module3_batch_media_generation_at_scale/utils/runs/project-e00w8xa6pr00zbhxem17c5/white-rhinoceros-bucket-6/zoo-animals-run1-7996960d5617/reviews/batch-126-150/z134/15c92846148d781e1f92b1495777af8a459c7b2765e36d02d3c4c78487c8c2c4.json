@@ -1,0 +1,15 @@
+{
+  "id": "z134",
+  "name": "Rumi",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z134/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 478,
+  "tokens_out": 98,
+  "image_sha256": "72934372a174e8bd5027130a866b0f5be421d5b7e8cbfaab8d87545f1e19dfca",
+  "reasons": [
+    "The loon is standing in water, but is not actively splashing or enjoying puddles as requested. The scene lacks dynamic action showing enjoyment of splashing.",
+    "There appears to be lettering/a signature in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to specifically request the loon actively splashing and creating ripples in the water, demonstrating enjoyment. Also, ensure no lettering or logos are present in the image."
+}

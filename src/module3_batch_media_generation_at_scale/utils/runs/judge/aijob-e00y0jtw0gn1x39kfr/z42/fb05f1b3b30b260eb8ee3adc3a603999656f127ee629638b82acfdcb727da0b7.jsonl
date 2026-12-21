@@ -1,0 +1,1 @@
+{"tokens_in": 476, "tokens_out": 63, "review": {"verdict": "RETRY", "reasons": ["The animal is not enjoying following sparkling trails.", "There is lettering in the bottom right corner."], "fix": "Revise the prompt to specifically request the sugar glider following sparkling trails. Add 'no lettering or logos' to the negative prompt.", "tokens_in": 476, "tokens_out": 63}}

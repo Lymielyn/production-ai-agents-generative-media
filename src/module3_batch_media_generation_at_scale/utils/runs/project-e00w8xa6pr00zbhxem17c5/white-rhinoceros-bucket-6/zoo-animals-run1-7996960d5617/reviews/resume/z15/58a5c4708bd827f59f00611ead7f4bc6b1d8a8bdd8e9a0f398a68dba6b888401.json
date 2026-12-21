@@ -1,0 +1,12 @@
+{
+  "id": "z15",
+  "name": "Olive",
+  "job_id": "aijob-e00x31n45z7yz12ep7",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/resume/cards/z15/illustration.png",
+  "verdict": "PASS",
+  "tokens_in": 475,
+  "tokens_out": 43,
+  "image_sha256": "413cc36627ed8c9bff03781d0a4a94cb94bd0e4c9b729f1a6f57bd433f2c831d",
+  "reasons": [],
+  "fix": "The illustration successfully depicts a polar bear under the moonlight, without any lettering or logos. The bear appears to be enjoying the scene."
+}

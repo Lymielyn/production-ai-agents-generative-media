@@ -1,0 +1,15 @@
+{
+  "id": "z161",
+  "name": "Theo",
+  "job_id": "aijob-e00n0vskebd3adnn9w",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-151-175/cards/z161/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 101,
+  "image_sha256": "4c3129ed6af1d9b8ba358f212d8b470a93fe739e446b895100ec01ed867a40cf",
+  "reasons": [
+    "The turtle is near pebbles, but isn't actively *collecting* them. It's just walking near them.",
+    "There is a signature/logo in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to specifically request the turtle actively collecting pebbles, perhaps with one in its mouth or flipper. Also, add 'no signature' or 'no logos' to the 'Must not show' section."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "z164",
+  "name": "Wally",
+  "job_id": "aijob-e00n0vskebd3adnn9w",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-151-175/cards/z164/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 123,
+  "image_sha256": "70b8436b03c6bbdc993455bda2d28cf849f55c56921a05720b5232394fe17e47",
+  "reasons": [
+    "Lettering/logos are present in the bottom corners of the image.",
+    "The tortoise is not clearly 'enjoying' the snowflakes; it's just standing in them. There's no expression or action indicating enjoyment."
+  ],
+  "fix": "Remove the lettering/logos. Revise the prompt to specifically request an expression of enjoyment (e.g., 'Wally looking up at the snowflakes with a happy expression') or an action that implies enjoyment (e.g., 'Wally tilting its head back to catch snowflakes on its nose')."
+}

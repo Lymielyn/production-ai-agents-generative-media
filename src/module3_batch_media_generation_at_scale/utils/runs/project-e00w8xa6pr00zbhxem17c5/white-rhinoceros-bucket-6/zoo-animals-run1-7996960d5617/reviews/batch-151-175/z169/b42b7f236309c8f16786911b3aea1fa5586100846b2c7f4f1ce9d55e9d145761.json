@@ -1,0 +1,16 @@
+{
+  "id": "z169",
+  "name": "Basil",
+  "job_id": "aijob-e00n0vskebd3adnn9w",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-151-175/cards/z169/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 115,
+  "image_sha256": "9147188693fa28a620978d43e272fc5f729251b40698127c4dd82b98c6764f2e",
+  "reasons": [
+    "The gecko is not enjoying painting.",
+    "There are no berry colours visible, nor any evidence of painting.",
+    "There is a logo in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to explicitly state the gecko is *actively* painting with berries or berry juice, and to ensure no logos or lettering are present. For example: 'Basil, a gecko, happily painting a picture with crushed berries on a small canvas. The scene should be vibrant with berry colours. No lettering or logos.'"
+}

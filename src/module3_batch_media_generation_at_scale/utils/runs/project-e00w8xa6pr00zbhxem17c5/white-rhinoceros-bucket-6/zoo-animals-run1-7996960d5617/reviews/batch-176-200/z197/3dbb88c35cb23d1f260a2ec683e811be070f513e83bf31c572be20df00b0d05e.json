@@ -1,0 +1,15 @@
+{
+  "id": "z197",
+  "name": "Elsie",
+  "job_id": "aijob-e00n0y8fxr8b43df7f",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-176-200/cards/z197/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 88,
+  "image_sha256": "e48189209a501d311803f2ed63f3d3c5fb27bcf776003e958d7df4c38c20329e",
+  "reasons": [
+    "The animal is not gathering pinecones, nor is it enjoying them. It is simply coiled in a natural environment.",
+    "There is a signature/logo in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to specifically request Elsie the gaboon viper gathering or playing with pinecones. Add 'no signature' or 'no logos' to the negative constraints."
+}

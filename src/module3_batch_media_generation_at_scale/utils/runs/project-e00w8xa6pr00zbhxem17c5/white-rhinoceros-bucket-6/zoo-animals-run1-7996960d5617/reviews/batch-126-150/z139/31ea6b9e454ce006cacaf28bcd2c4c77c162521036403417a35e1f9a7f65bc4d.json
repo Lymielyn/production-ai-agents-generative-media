@@ -1,0 +1,15 @@
+{
+  "id": "z139",
+  "name": "Wren",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z139/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 97,
+  "image_sha256": "87d63d3b152d2f23e4b9e5dd4711aedca949c88c6eeec49bd621871e340d70a7",
+  "reasons": [
+    "The animal is not shown enjoying building tiny nests.",
+    "There is a logo in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to explicitly request the spoonbill building tiny nests and to exclude any logos or signatures. For example: 'Storybook scene: Wren, a roseate spoonbill building tiny nests. Must show: the animal enjoying building tiny nests. Must not show: lettering or logos.'"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "z21",
+  "name": "Umber",
+  "job_id": "aijob-e00x31n45z7yz12ep7",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/resume/cards/z21/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 483,
+  "tokens_out": 93,
+  "image_sha256": "bc269fe21b1b5aac928639414871caaa46994932b9f87cad8be97e2431a86bf0",
+  "reasons": [
+    "The lemur is not shown collecting smooth pebbles.",
+    "The lemur is sitting on a rock, not collecting pebbles."
+  ],
+  "fix": "Revise the prompt to specifically request the lemur actively collecting pebbles. For example: 'Storybook scene: Umber, a black-and-white ruffed lemur collecting smooth pebbles. The lemur should be shown picking up or holding pebbles.'"
+}

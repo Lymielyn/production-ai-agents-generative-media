@@ -1,0 +1,15 @@
+{
+  "id": "z179",
+  "name": "Lottie",
+  "job_id": "aijob-e00n0y8fxr8b43df7f",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-176-200/cards/z179/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 88,
+  "image_sha256": "0bc6fafaa607e9994105e158d602b7e2baa976898676dca4d20362fd5ad23834",
+  "reasons": [
+    "The frog is not shown building or enjoying building tiny nests.",
+    "The prompt specifies a 'golden poison frog' but the frog in the image is a more generic yellow frog."
+  ],
+  "fix": "Revise the prompt to explicitly state the frog is actively building or interacting with tiny nests. Add 'golden poison frog' to the prompt to ensure the correct species is depicted."
+}

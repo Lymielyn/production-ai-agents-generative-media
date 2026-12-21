@@ -1,0 +1,15 @@
+{
+  "id": "z04",
+  "name": "Dapple",
+  "job_id": "aijob-e00h89eaxgyq84wfje",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/first/cards/z04/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 147,
+  "image_sha256": "12e8fd97a3881d2fd70d0d35aadd8c0e4e94d67e6b7cee8e080f9878cc4aee68",
+  "reasons": [
+    "The elephant does not appear to be enjoying watching the snowflakes. Its expression is neutral, and it's not looking up at them.",
+    "The brief specifies an African elephant, but the illustration's style doesn't strongly convey that. More emphasis on African savanna vegetation would help."
+  ],
+  "fix": "Revise the prompt to specifically request the elephant looking upwards with a joyful expression, and to include more savanna-like plants in the background to emphasize the African setting. For example: 'Storybook scene: Dapple, an African elephant looking up with a joyful expression as snowflakes land on its trunk and head. The background should include acacia trees and dry grasses.'"
+}

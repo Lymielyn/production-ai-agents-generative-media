@@ -1,0 +1,12 @@
+{
+  "id": "z117",
+  "name": "Alfie",
+  "job_id": "aijob-e00avb7aj7fpvhe9r7",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-101-125/cards/z117/illustration.png",
+  "verdict": "PASS",
+  "tokens_in": 476,
+  "tokens_out": 46,
+  "image_sha256": "48fc943306064b131e8df8d11ac6f4ba1198ef90fef504b5155a419e104fa452",
+  "reasons": [],
+  "fix": "The illustration successfully depicts a red kite (Alfie) enjoying gathering pinecones and does not contain any lettering or logos. No changes are needed."
+}

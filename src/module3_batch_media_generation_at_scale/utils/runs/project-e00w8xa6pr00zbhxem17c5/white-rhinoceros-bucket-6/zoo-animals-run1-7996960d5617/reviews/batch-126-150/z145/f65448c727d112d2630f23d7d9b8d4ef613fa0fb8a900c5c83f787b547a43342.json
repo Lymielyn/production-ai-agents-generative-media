@@ -1,0 +1,15 @@
+{
+  "id": "z145",
+  "name": "Cicely",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z145/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 91,
+  "image_sha256": "2129e148e2ade9a259b00676929eba862d1d1bd7dd727ba70c9e07787d2405cf",
+  "reasons": [
+    "The animal is not enjoying sniffing cinnamon sticks.",
+    "Cinnamon sticks are not present in the illustration."
+  ],
+  "fix": "Revise the prompt to explicitly include cinnamon sticks and the action of sniffing. For example: 'Storybook scene: Cicely, a hoopoe, enjoying sniffing cinnamon sticks. Must show: the animal enjoying sniffing cinnamon sticks. Must not show: lettering or logos.'"
+}

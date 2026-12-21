@@ -1,0 +1,15 @@
+{
+  "id": "z152",
+  "name": "Jojo",
+  "job_id": "aijob-e00n0vskebd3adnn9w",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-151-175/cards/z152/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 101,
+  "image_sha256": "c4138ebcf67f5b185fa544c8cdcfcae8da353590563630fd65f18704df6d270d",
+  "reasons": [
+    "The illustration shows a single robin and does not depict the animal enjoying making new friends.",
+    "The prompt requests a 'storybook scene' which implies a more complex composition than a single animal portrait."
+  ],
+  "fix": "Revise the prompt to include other animals interacting with the robin, suggesting friendship. For example: 'Storybook scene: Jojo, a European robin, happily interacting with a squirrel and a hedgehog in a sunny forest clearing.'"
+}

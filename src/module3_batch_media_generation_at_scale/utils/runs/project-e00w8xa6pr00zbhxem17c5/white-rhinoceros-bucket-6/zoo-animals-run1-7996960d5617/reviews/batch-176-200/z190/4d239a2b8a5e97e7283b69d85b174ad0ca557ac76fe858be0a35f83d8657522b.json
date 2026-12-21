@@ -1,0 +1,15 @@
+{
+  "id": "z190",
+  "name": "Xyla",
+  "job_id": "aijob-e00n0y8fxr8b43df7f",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-176-200/cards/z190/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 478,
+  "tokens_out": 139,
+  "image_sha256": "60a59528d8e03be7f69bf7dff74083381ff4ac845c67d43e26295b59de9b29d1",
+  "reasons": [
+    "The prompt asks for heart-shaped *twigs*, but the illustration shows heart-shaped leaves and a heart-shaped fruit. The snake is near these shapes, but it isn't clear it is 'enjoying finding' them.",
+    "There is lettering/a signature in the bottom right corner of the image."
+  ],
+  "fix": "Revise the prompt to specifically request heart-shaped leaves or fruit if that is the intention. Ensure the snake is interacting with the heart shapes in a way that conveys enjoyment (e.g., looking at them, nudging them with its nose). Remove the signature from the image."
+}

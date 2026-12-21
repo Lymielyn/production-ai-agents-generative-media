@@ -1,0 +1,15 @@
+{
+  "id": "z120",
+  "name": "Dandelion",
+  "job_id": "aijob-e00avb7aj7fpvhe9r7",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-101-125/cards/z120/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 478,
+  "tokens_out": 92,
+  "image_sha256": "8e1f652dae7839e8c06cc7dd7b86933b0544c0c234fb64539ce54a53d543a270",
+  "reasons": [
+    "The falcon is not enjoying dancing.",
+    "The falcon is not in falling leaves; the leaves are simply around it."
+  ],
+  "fix": "Rewrite the prompt to explicitly state the falcon is actively dancing *in* a pile of falling leaves, showing movement and enjoyment. For example: 'Storybook scene: Dandelion, a peregrine falcon joyfully dancing in a swirling pile of autumn leaves.'"
+}

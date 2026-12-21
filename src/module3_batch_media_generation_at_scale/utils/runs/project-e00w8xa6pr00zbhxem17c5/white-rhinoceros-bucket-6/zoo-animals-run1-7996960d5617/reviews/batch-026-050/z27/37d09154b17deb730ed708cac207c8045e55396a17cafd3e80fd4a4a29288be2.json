@@ -1,0 +1,15 @@
+{
+  "id": "z27",
+  "name": "Biscuit",
+  "job_id": "aijob-e00y0jtw0gn1x39kfr",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-026-050/cards/z27/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 112,
+  "image_sha256": "f03a56ce1bb50409c7d39b54525704c56bdd61d6651557bcf8d553e355aa93e4",
+  "reasons": [
+    "The animal is in a boat, but it is not making leaf boats. It is simply *in* a boat with leaves around it.",
+    "The animal is a gibbon, but appears more like an orangutan."
+  ],
+  "fix": "Revise the prompt to specifically request the gibbon *making* leaf boats, actively folding or arranging leaves into boat shapes. Also, emphasize the gibbon's features to ensure it is clearly identifiable as a gibbon, not an orangutan."
+}

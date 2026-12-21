@@ -1,0 +1,15 @@
+{
+  "id": "z95",
+  "name": "Truffle",
+  "job_id": "aijob-e00m6qnpep7wewydc6",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-076-100/cards/z95/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 126,
+  "image_sha256": "a5bb6566200aca4c35d055f77cd30e98f791e98ef6cc98f3720bcf621e29e7b1",
+  "reasons": [
+    "The penguin is not clearly 'enjoying following the moonlight'. It's just standing and looking. The prompt asks for a sense of enjoyment or following the light.",
+    "The scene lacks a clear indication of 'following' - perhaps the penguin is walking towards the moon, or looking up with a happy expression."
+  ],
+  "fix": "Revise the prompt to specifically request the penguin walking towards or looking up at the moon with a happy expression. For example: 'Storybook scene: Truffle, an emperor penguin walking towards a bright moonlight with a joyful expression.'"
+}

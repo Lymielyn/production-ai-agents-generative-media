@@ -1,0 +1,1 @@
+{"tokens_in": 476, "tokens_out": 54, "review": {"verdict": "RETRY", "reasons": ["There is a signature/logo in the bottom right corner of the image."], "fix": "Regenerate the image and specifically instruct the model to not include any lettering, signatures, or logos.", "tokens_in": 476, "tokens_out": 54}}

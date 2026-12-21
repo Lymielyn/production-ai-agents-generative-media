@@ -1,0 +1,15 @@
+{
+  "id": "z157",
+  "name": "Ollie",
+  "job_id": "aijob-e00n0vskebd3adnn9w",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-151-175/cards/z157/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 474,
+  "tokens_out": 110,
+  "image_sha256": "0669a9344352718e2abf11aac7f19eaac63ad27470b7237109d80cc2e9486fb4",
+  "reasons": [
+    "The hummingbird is perched near a pinecone, but it is not clearly 'enjoying gathering' it. It's just sitting near it.",
+    "There is a signature/logo in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to specifically request the hummingbird actively interacting with the pinecone (e.g., holding it, attempting to carry it, pecking at it). Also, add 'no signature' or 'no logos' to the negative constraints."
+}

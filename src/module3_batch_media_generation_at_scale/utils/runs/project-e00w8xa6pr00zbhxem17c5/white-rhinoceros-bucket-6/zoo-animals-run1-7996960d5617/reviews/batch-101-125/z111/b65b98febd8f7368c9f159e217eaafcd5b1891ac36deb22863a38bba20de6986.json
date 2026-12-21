@@ -1,0 +1,15 @@
+{
+  "id": "z111",
+  "name": "Ruffles",
+  "job_id": "aijob-e00avb7aj7fpvhe9r7",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-101-125/cards/z111/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 75,
+  "image_sha256": "faa227066869b4476a5c3590f20712bf1ba71f48dde20d249b7b0355bf1ac310",
+  "reasons": [
+    "The peacock is not enjoying sorting colourful buttons.",
+    "There are no buttons visible in the illustration."
+  ],
+  "fix": "Revise the prompt to explicitly request the peacock interacting with and sorting colourful buttons. For example: 'Storybook scene: Ruffles, a peacock, happily sorting a pile of colourful buttons.'"
+}

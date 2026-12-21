@@ -1,0 +1,15 @@
+{
+  "id": "z37",
+  "name": "Toffee",
+  "job_id": "aijob-e00y0jtw0gn1x39kfr",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-026-050/cards/z37/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 176,
+  "image_sha256": "933a5c16f4d0534c20b0710ed2902a220508933beca44aa60d4b021c5c845602",
+  "reasons": [
+    "The koala is holding a pinecone, but isn't clearly *enjoying gathering* them. It's just holding one. The scene lacks a sense of activity or enjoyment related to gathering.",
+    "There is a signature in the bottom right corner, which is lettering and therefore violates the 'Must not show' requirement."
+  ],
+  "fix": "Revise the prompt to emphasize the koala actively gathering pinecones, perhaps with multiple pinecones around it, or in the process of picking one up.  Specifically request 'no signature' or 'no lettering' to avoid the logo issue. For example: 'Storybook scene: Toffee, a koala actively gathering pinecones in a forest setting. The koala should appear happy and engaged in collecting pinecones. Must not show lettering or logos.'"
+}

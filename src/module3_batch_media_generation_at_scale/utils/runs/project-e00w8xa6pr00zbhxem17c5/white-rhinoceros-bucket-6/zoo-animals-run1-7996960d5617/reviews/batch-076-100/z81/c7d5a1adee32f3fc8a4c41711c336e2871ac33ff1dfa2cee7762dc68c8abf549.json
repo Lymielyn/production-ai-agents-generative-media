@@ -1,0 +1,16 @@
+{
+  "id": "z81",
+  "name": "Everest",
+  "job_id": "aijob-e00m6qnpep7wewydc6",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-076-100/cards/z81/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 121,
+  "image_sha256": "73cb2e1a768d2e7065276f3b4996a881ce81d85b803e115400e31dfbdb789472",
+  "reasons": [
+    "The animal is not shown enjoying collecting smooth pebbles.",
+    "The animal is standing near pebbles, but is not interacting with them in a way that suggests enjoyment or collection.",
+    "The deer is red, as requested, but doesn't appear to be *enjoying* collecting pebbles."
+  ],
+  "fix": "Revise the prompt to specifically request the deer interacting with the pebbles, such as nudging them with its nose, or having a small pile of pebbles it has collected. Emphasize the 'enjoying' aspect of the action."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "z182",
+  "name": "Oona",
+  "job_id": "aijob-e00n0y8fxr8b43df7f",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-176-200/cards/z182/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 84,
+  "image_sha256": "843dd3ab4ff069a849f99757faf8a5e037a37d5ff343d798b2804fe1207a4c8d",
+  "reasons": [
+    "The animal is not following sparkling trails.",
+    "The animal appears to be a leopard gecko, not a newt.",
+    "There is lettering/a logo in the bottom right corner."
+  ],
+  "fix": "Regenerate the image, specifying a newt following sparkling trails and ensuring no lettering or logos are present.  Be specific about the animal type."
+}

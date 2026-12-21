@@ -1,0 +1,12 @@
+{
+  "id": "z176",
+  "name": "Inky",
+  "job_id": "aijob-e00n0y8fxr8b43df7f",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-176-200/cards/z176/illustration.png",
+  "verdict": "PASS",
+  "tokens_in": 478,
+  "tokens_out": 26,
+  "image_sha256": "bd469df29723151a660fcf6c1fd349c0ef4f9987cac9503bcd82b7bfff0f7c36",
+  "reasons": [],
+  "fix": "The illustration fulfills all requirements of the brief."
+}

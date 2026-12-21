@@ -1,0 +1,15 @@
+{
+  "id": "z19",
+  "name": "Saffron",
+  "job_id": "aijob-e00x31n45z7yz12ep7",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/resume/cards/z19/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 91,
+  "image_sha256": "247acf2621bdf270b55e8277329fb7dfc870e12f4157457254bceadf99475342",
+  "reasons": [
+    "The animal depicted is a fox, not a coati.",
+    "The animal is not building or enjoying building tiny nests."
+  ],
+  "fix": "Revise the prompt to specifically request a coati and to include the action of building or enjoying building tiny nests. For example: 'Storybook scene: Saffron, a coati, happily building a tiny nest out of twigs and leaves.'"
+}

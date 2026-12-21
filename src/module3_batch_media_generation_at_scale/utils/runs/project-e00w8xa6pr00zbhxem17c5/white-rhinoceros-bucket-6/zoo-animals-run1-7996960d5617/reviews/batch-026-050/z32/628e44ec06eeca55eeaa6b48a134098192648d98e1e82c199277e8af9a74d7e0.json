@@ -1,0 +1,15 @@
+{
+  "id": "z32",
+  "name": "Mochi",
+  "job_id": "aijob-e00y0jtw0gn1x39kfr",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-026-050/cards/z32/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 478,
+  "tokens_out": 122,
+  "image_sha256": "4d2a59d77f420482364ce99a491d7b513fdc623eb8adce5a9ca10b5e579905a7",
+  "reasons": [
+    "The illustration shows a monkey, but it is not a proboscis monkey (it lacks the distinctive large nose).",
+    "The monkey is alone and not enjoying making new friends."
+  ],
+  "fix": "Revise the prompt to specifically request a proboscis monkey interacting with other animals, demonstrating enjoyment of making new friends. For example: 'Storybook scene: A proboscis monkey happily playing with a group of orangutans. Must show: the proboscis monkey enjoying making new friends. Must not show: lettering or logos.'"
+}

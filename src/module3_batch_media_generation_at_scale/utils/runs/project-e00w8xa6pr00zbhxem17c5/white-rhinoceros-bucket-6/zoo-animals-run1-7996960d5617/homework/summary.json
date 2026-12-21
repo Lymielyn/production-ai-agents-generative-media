@@ -1,0 +1,51 @@
+{
+  "records": 200,
+  "completed_records": 200,
+  "outcome": "pass rate 10% below 70%",
+  "job_ids": [
+    "aijob-e00h89eaxgyq84wfje",
+    "aijob-e00x31n45z7yz12ep7",
+    "aijob-e00y0jtw0gn1x39kfr",
+    "aijob-e00n296dndmpg6beyf",
+    "aijob-e00m6qnpep7wewydc6",
+    "aijob-e00avb7aj7fpvhe9r7",
+    "aijob-e00vd94je0tm67nyks",
+    "aijob-e00n0vskebd3adnn9w",
+    "aijob-e00n0y8fxr8b43df7f"
+  ],
+  "peak_parallel_jobs": 7,
+  "actual_wall_min": 36.7,
+  "total_cost_usd": 2.43,
+  "accepted_illustrations": 21,
+  "reviewed_illustrations": 200,
+  "completed_before_interruption": [
+    "z01",
+    "z02",
+    "z03",
+    "z04",
+    "z05"
+  ],
+  "generated_on_resume": [
+    "z06",
+    "z07",
+    "z08",
+    "z09",
+    "z10",
+    "z11",
+    "z12",
+    "z13",
+    "z14",
+    "z15",
+    "z16",
+    "z17",
+    "z18",
+    "z19",
+    "z20",
+    "z21",
+    "z22",
+    "z23",
+    "z24",
+    "z25"
+  ],
+  "regenerated_count": 0
+}

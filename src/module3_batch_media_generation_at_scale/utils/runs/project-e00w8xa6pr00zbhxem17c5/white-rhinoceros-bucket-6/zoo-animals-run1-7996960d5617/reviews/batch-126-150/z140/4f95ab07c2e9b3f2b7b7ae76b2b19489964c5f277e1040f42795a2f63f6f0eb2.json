@@ -1,0 +1,15 @@
+{
+  "id": "z140",
+  "name": "Xavi",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z140/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 101,
+  "image_sha256": "526ec471839b94e1c939a39eb8b08c74cfa1aa0b9929d30e5856594ad88e1cd5",
+  "reasons": [
+    "The kiwi is not clearly enjoying dancing.",
+    "There are falling leaves, but the scene doesn't convey a sense of dancing or active enjoyment of the leaves."
+  ],
+  "fix": "Revise the prompt to specifically request the kiwi in a dynamic pose, such as leaping or twirling, with leaves swirling around it to emphasize the dancing aspect.  For example: 'Xavi, a kiwi, joyfully dancing amongst swirling autumn leaves.'"
+}

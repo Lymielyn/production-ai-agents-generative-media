@@ -1,0 +1,12 @@
+{
+  "id": "z31",
+  "name": "Marble",
+  "job_id": "aijob-e00y0jtw0gn1x39kfr",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-026-050/cards/z31/illustration.png",
+  "verdict": "PASS",
+  "tokens_in": 477,
+  "tokens_out": 43,
+  "image_sha256": "fb8e0d08022f75f3554d779e741b7934e63588f3772504583478b6bb118eb7e6",
+  "reasons": [],
+  "fix": "The illustration meets all requirements. The marmoset is clearly enjoying sorting colourful buttons, and there are no visible logos or lettering."
+}

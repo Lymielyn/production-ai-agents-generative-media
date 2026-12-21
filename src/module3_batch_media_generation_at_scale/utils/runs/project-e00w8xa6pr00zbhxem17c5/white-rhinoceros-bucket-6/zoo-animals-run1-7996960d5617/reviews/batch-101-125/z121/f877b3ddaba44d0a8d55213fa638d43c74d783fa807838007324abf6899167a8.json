@@ -1,0 +1,15 @@
+{
+  "id": "z121",
+  "name": "Esti",
+  "job_id": "aijob-e00avb7aj7fpvhe9r7",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-101-125/cards/z121/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 70,
+  "image_sha256": "e21dbe4f273c4ac8583bc602a5e70ad9a23b46d57e59d3be0f5df8d4f480cecc",
+  "reasons": [
+    "The animal is not enjoying collecting smooth pebbles.",
+    "The scene does not depict pebble collecting."
+  ],
+  "fix": "Revise the prompt to explicitly include the kestrel interacting with smooth pebbles, such as 'Esti, a kestrel, happily collecting smooth pebbles in a natural setting.'"
+}

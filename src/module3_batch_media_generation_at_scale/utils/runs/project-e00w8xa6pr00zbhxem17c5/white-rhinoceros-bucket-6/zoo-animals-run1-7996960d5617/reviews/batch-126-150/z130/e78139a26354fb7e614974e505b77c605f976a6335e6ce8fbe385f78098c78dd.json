@@ -1,0 +1,16 @@
+{
+  "id": "z130",
+  "name": "Nori",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z130/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 479,
+  "tokens_out": 85,
+  "image_sha256": "0691c54f410f0ef032c1df37da4fbe661911a6986b1d58b21925f2f1ae2dc8c6",
+  "reasons": [
+    "The duck is not enjoying finding heart-shaped twigs.",
+    "There are no heart-shaped twigs in the scene.",
+    "There is a logo in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to specifically request the duck interacting with heart-shaped twigs.  Remove any mention of a logo or ensure the image generation process avoids including them."
+}

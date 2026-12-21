@@ -1,0 +1,15 @@
+{
+  "id": "z07",
+  "name": "Glimmer",
+  "job_id": "aijob-e00x31n45z7yz12ep7",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/resume/cards/z07/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 101,
+  "image_sha256": "81420f8dd570669363ea90d9571fc7188b04b53927a4cd568dde9f020fae4eb9",
+  "reasons": [
+    "The okapi is not enjoying making leaf boats.",
+    "There is lettering (OK) in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to specifically request the okapi interacting with leaf boats in a playful manner, and to explicitly state 'no lettering or signatures'. For example: 'Storybook scene: Glimmer, a okapi, happily pushing a leaf boat down a small stream. No lettering or signatures.'"
+}

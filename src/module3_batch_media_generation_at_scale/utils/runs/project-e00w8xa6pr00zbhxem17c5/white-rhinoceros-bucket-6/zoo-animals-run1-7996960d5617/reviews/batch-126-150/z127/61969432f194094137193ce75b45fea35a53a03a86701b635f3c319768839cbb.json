@@ -1,0 +1,15 @@
+{
+  "id": "z127",
+  "name": "Kumo",
+  "job_id": "aijob-e00vd94je0tm67nyks",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-126-150/cards/z127/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 92,
+  "image_sha256": "183582605f39f893d351ddfe164784606b0c9b945c9509b3715da84fdc8e0867",
+  "reasons": [
+    "The animal is not enjoying making leaf boats.",
+    "Lettering/logo is present in the top right corner of the image."
+  ],
+  "fix": "Revise the prompt to specifically request the stork making or playing with leaf boats. Remove any requests for lettering or logos, or explicitly state 'no lettering or logos'. Consider adding details like leaves, water, or a playful expression to convey enjoyment."
+}

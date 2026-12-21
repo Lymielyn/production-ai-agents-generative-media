@@ -1,0 +1,1 @@
+{"tokens_in": 479, "tokens_out": 74, "review": {"verdict": "RETRY", "reasons": ["The camel is not splashing in puddles.", "There are no puddles in the scene."], "fix": "Revise the prompt to explicitly request puddles and the camel interacting with them, e.g., 'Tansy, a dromedary camel, happily splashing in puddles.'", "tokens_in": 479, "tokens_out": 74}}

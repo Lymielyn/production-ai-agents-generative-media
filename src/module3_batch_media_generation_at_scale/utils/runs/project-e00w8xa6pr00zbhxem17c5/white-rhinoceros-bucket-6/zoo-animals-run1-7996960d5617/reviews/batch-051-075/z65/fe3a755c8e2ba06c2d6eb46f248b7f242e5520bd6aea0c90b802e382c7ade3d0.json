@@ -1,0 +1,12 @@
+{
+  "id": "z65",
+  "name": "Jinx",
+  "job_id": "aijob-e00n296dndmpg6beyf",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-051-075/cards/z65/illustration.png",
+  "verdict": "PASS",
+  "tokens_in": 476,
+  "tokens_out": 26,
+  "image_sha256": "c53265661dd7786f079fa0b36584fb9debf0af841ee800c9612fcb17736227aa",
+  "reasons": [],
+  "fix": "The illustration fulfills all requirements of the brief."
+}

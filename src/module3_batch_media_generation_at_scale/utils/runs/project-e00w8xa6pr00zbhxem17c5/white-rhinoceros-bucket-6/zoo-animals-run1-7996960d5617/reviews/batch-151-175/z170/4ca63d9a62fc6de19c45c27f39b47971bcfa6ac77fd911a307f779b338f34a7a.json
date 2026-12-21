@@ -1,0 +1,15 @@
+{
+  "id": "z170",
+  "name": "Cosmo",
+  "job_id": "aijob-e00n0vskebd3adnn9w",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-151-175/cards/z170/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 477,
+  "tokens_out": 93,
+  "image_sha256": "7e998aac34b3c9eabee863990bc809339c8fbffcd5bd4e2e3b615b3cf3926a32",
+  "reasons": [
+    "The illustration does not show the animal enjoying finding heart-shaped twigs.",
+    "There is a signature/logo in the bottom right corner."
+  ],
+  "fix": "Revise the prompt to explicitly request heart-shaped twigs near the bearded dragon and to exclude any signatures or logos. For example: 'Storybook scene: Cosmo, a bearded dragon enjoying finding heart-shaped twigs. No lettering or logos.'"
+}

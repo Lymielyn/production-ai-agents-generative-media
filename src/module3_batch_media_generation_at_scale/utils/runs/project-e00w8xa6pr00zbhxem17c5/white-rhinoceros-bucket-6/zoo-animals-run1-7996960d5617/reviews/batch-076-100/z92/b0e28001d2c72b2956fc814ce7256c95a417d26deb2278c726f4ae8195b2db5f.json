@@ -1,0 +1,15 @@
+{
+  "id": "z92",
+  "name": "Pancake",
+  "job_id": "aijob-e00m6qnpep7wewydc6",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-076-100/cards/z92/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 88,
+  "image_sha256": "03e064a4eb5eb3d76b168d54b11aa452cf8c5a8a3f32b594a34db496c13dcef9",
+  "reasons": [
+    "The illustration shows a single hare and does not depict the animal enjoying making new friends.",
+    "The prompt requests a European hare, but this is not verifiable from the image alone."
+  ],
+  "fix": "Regenerate the image with the hare interacting positively with other animals, clearly showing enjoyment of new friendships. Specify 'European hare' in the prompt to ensure the correct species."
+}

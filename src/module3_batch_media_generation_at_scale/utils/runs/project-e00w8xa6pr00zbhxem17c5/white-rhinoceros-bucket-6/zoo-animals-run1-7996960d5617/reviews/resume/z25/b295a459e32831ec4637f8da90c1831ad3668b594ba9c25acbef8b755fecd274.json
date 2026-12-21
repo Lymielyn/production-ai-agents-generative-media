@@ -1,0 +1,15 @@
+{
+  "id": "z25",
+  "name": "Ziggy",
+  "job_id": "aijob-e00x31n45z7yz12ep7",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/resume/cards/z25/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 100,
+  "image_sha256": "d877131ab3809f69c85bb7d264c40a54fa3c58794ac8f5d0f010773cff1ecba8",
+  "reasons": [
+    "The animal is not enjoying sniffing cinnamon sticks.",
+    "Cinnamon sticks are not present in the illustration."
+  ],
+  "fix": "Revise the prompt to explicitly include cinnamon sticks near the gorilla's nose, and ensure the gorilla's expression and pose suggest enjoyment while smelling them. For example: \"Storybook scene: Ziggy, a gorilla enjoying sniffing cinnamon sticks. The gorilla is looking at the cinnamon sticks with a happy expression.\" "
+}

@@ -1,0 +1,15 @@
+{
+  "id": "z82",
+  "name": "Flossie",
+  "job_id": "aijob-e00m6qnpep7wewydc6",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-076-100/cards/z82/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 92,
+  "image_sha256": "6dc573950a0abdeee94b93b1cf0145ea5cbf919326792bf2b7ec79543fbd977f",
+  "reasons": [
+    "The reindeer is not following sparkling trails.",
+    "The reindeer is not visibly enjoying itself."
+  ],
+  "fix": "Revise the prompt to explicitly request sparkling trails and a joyful expression on the reindeer's face. For example: 'Storybook scene: Flossie, a reindeer happily following sparkling trails. Must show: the animal enjoying following sparkling trails. Must not show: lettering or logos.'"
+}

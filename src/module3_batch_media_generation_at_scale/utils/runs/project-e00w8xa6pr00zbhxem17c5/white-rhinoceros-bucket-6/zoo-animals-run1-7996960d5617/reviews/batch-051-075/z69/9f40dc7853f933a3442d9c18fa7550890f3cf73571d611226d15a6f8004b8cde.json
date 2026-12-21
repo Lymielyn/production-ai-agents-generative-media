@@ -1,0 +1,16 @@
+{
+  "id": "z69",
+  "name": "Nimbus",
+  "job_id": "aijob-e00n296dndmpg6beyf",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-051-075/cards/z69/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 476,
+  "tokens_out": 97,
+  "image_sha256": "740e290a89b96e42e5eec80cfdba59597e67d5b4aaaa51e07492c62feb359969",
+  "reasons": [
+    "The animal is not enjoying painting.",
+    "There are no berry colours visible.",
+    "The animal is a jerboa, but it's not actively painting with berry colours as requested."
+  ],
+  "fix": "Revise the prompt to explicitly request the jerboa to be shown *while* painting with visible berry-coloured paints or materials. Add details like a canvas, brush, or berry pigments to emphasize the painting activity."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "z43",
+  "name": "Fizzy",
+  "job_id": "aijob-e00y0jtw0gn1x39kfr",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-026-050/cards/z43/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 480,
+  "tokens_out": 111,
+  "image_sha256": "713b22211c69d3b69cee7998292b6f5060ad7fe0fbe5a49b7a1a373d0a3ba87e",
+  "reasons": [
+    "The illustration does not show the animal enjoying curling up with a warm blanket.",
+    "There is lettering/a logo in the bottom left corner."
+  ],
+  "fix": "Revise the prompt to explicitly request a blanket and to ensure no logos or lettering are present. For example: 'Storybook scene: Fizzy, a platypus, curled up with a warm, colorful blanket. Must show: the animal enjoying curling up with a warm blanket. Must not show: lettering or logos.'"
+}

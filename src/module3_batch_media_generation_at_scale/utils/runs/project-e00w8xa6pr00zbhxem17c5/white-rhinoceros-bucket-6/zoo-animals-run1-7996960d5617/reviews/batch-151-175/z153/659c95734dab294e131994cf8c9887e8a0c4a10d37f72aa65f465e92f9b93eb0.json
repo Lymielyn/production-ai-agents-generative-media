@@ -1,0 +1,15 @@
+{
+  "id": "z153",
+  "name": "Kaya",
+  "job_id": "aijob-e00n0vskebd3adnn9w",
+  "key": "runs/03-batch-media-generation-at-scale/zoo-animals-run1-7996960d5617/batch-151-175/cards/z153/illustration.png",
+  "verdict": "RETRY",
+  "tokens_in": 475,
+  "tokens_out": 100,
+  "image_sha256": "d1a659260917607ba449b5250cbabf84f9f39cdce831e87be80e2451e17ac924",
+  "reasons": [
+    "The bird is not shown *enjoying* sharing berry snacks; it's simply near them.",
+    "The bird appears to be a robin, not a nightingale."
+  ],
+  "fix": "Revise the prompt to specifically request the bird actively sharing or eating berries with a joyful expression. Also, specify 'nightingale' characteristics (e.g., more muted colors, longer tail) to ensure the correct bird species is generated."
+}
